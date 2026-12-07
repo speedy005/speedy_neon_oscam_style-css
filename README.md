@@ -1,6 +1,6 @@
-# ⚡ Speedy Neon WebIF 3D
+# ⚡ Speedy OSCam WebIF 3D – Theme Collection
 
-**CYBERPUNK EDITION — OSCAM CONTROL CENTER**
+**NEON · INFERNO X · PHANTOM X — OSCAM CONTROL CENTER**
 
 ![Speedy Neon WebIF 3D – design preview](speedy-neon-preview.png)
 
@@ -16,9 +16,19 @@
 
 Verwandle dein OSCam-WebIF in eine futuristische Kommandozentrale mit 3D-Chrom-Banner, leuchtenden Neon-Akzenten und dunklen Metallic-Oberflächen. Alles in einer einzigen CSS-Datei – ohne Änderungen am OSCam-Quellcode.
 
+### Drei Designs – drei Persönlichkeiten
+
+| Design | Farbwelt | CSS-Datei |
+|---|---|---|
+| ⚡ Neon 3D | Cyan, Orange, Chrom | [speedy_neon.css](speedy_neon.css) |
+| 🔥 Inferno X | Lava-Rot, Feuer-Orange, dunkles Metall | [speedy_inferno_x.css](speedy_inferno_x.css) |
+| 💜 Phantom X | Neon-Violett, Magenta, Titan-Chrom | [speedy_phantom_x.css](speedy_phantom_x.css) |
+
+Jedes Design besitzt ein eigenes eingebettetes Banner und eine eigene Farbpalette. Es wird jeweils nur eine CSS-Datei benötigt.
+
 ### Highlights
 
-- Futuristischer Cyberpunk-Banner mit Cyan- und Orange-Leuchteffekten
+- Drei futuristische Designs mit individuellen Bannern und Leuchteffekten
 - Moderne 3D-Menüs, Buttons, Tabellen und Tooltips
 - Zentral einstellbare Designfarben mit deutschen Kommentaren
 - Schwarze Live- und Status-Log-Fenster mit separat einstellbarer Schriftfarbe
@@ -26,9 +36,13 @@ Verwandle dein OSCam-WebIF in eine futuristische Kommandozentrale mit 3D-Chrom-B
 - Responsive Gestaltung für HD, FHD, WQHD, 4K und Mobilgeräte
 - Banner und DVBAPI-Bild direkt in der CSS eingebettet
 
+### Globales Layout-Update
+
+Alle drei Designs enthalten den erweiterten Layout-Fix: flexible Button-, Tabellen- und Formularhöhen, korrigierte Eingabe- und Auswahlfelder, vertikales Scrollen sowie eine Fußleiste im normalen Seitenfluss. Dadurch sollen insbesondere Save- und Reset-Buttons auch bei kleinen Browserfenstern vollständig erreichbar bleiben.
+
 ### Installation
 
-1. `speedy_neon.css` auf den Receiver oder OSCam-Server kopieren.
+1. Die gewünschte CSS-Datei auf den Receiver oder OSCam-Server kopieren.
 2. In der `oscam.conf` unter `[webif]` den CSS-Pfad einstellen, beispielsweise:
 
    ```ini
@@ -37,11 +51,15 @@ Verwandle dein OSCam-WebIF in eine futuristische Kommandozentrale mit 3D-Chrom-B
 
 3. Einstellung übernehmen und das WebIF mit **Strg + F5** neu laden.
 
+Für Inferno X oder Phantom X den Dateinamen im CSS-Pfad entsprechend ersetzen.
+
 Der Pfad ist ein Beispiel und muss zur eigenen Installation passen. Die bisherige CSS vorher sichern.
 
 ### Dein Design, deine Regeln
 
 Die Einstellungen befinden sich am Anfang der CSS im Bereich `:root`:
+
+Beispielwerte aus Neon 3D:
 
 ```css
 --banner-hoehe: 180px;
@@ -61,9 +79,19 @@ Mit `--banner-sichtbarkeit: none;` lässt sich der Banner ausblenden. Die Farben
 
 Transform your OSCam WebIF into a futuristic control center featuring a spectacular chrome banner, glowing neon accents and dark metallic surfaces. Everything is packed into a single CSS file — no OSCam source code modifications required.
 
+### Three designs – three personalities
+
+| Theme | Color palette | CSS file |
+|---|---|---|
+| ⚡ Neon 3D | Cyan, orange, chrome | [speedy_neon.css](speedy_neon.css) |
+| 🔥 Inferno X | Lava red, fiery orange, dark metal | [speedy_inferno_x.css](speedy_inferno_x.css) |
+| 💜 Phantom X | Neon violet, magenta, titanium chrome | [speedy_phantom_x.css](speedy_phantom_x.css) |
+
+Each theme features its own embedded banner and color palette. Only one CSS file is required at a time.
+
 ### Highlights
 
-- Futuristic cyberpunk banner with cyan and orange lighting
+- Three futuristic themes with individual banners and lighting effects
 - Modern 3D menus, buttons, tables and tooltips
 - Centralized, customizable color palette
 - Pure black live and status logs with independently adjustable text color
@@ -71,9 +99,13 @@ Transform your OSCam WebIF into a futuristic control center featuring a spectacu
 - Responsive design for HD, FHD, WQHD, 4K and mobile devices
 - Banner and DVBAPI artwork embedded directly in the CSS
 
+### Global layout update
+
+All three themes include the extended layout fix: flexible button, table and form heights, corrected input and selection fields, vertical scrolling and a footer in the normal page flow. These changes are intended to keep Save and Reset buttons fully accessible even in smaller browser windows.
+
 ### Installation
 
-1. Copy `speedy_neon.css` to your receiver or OSCam server.
+1. Copy your chosen CSS file to your receiver or OSCam server.
 2. Set the CSS path in the `[webif]` section of `oscam.conf`, for example:
 
    ```ini
@@ -81,6 +113,8 @@ Transform your OSCam WebIF into a futuristic control center featuring a spectacu
    ```
 
 3. Apply the setting and refresh your browser with **Ctrl + F5**.
+
+For Inferno X or Phantom X, replace the filename in the CSS path accordingly.
 
 Adjust the example path to your installation and back up your existing stylesheet first.
 
