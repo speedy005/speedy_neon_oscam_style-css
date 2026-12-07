@@ -2416,3 +2416,30 @@ textarea { line-height: 1.45; min-height: 3em; }
         margin-inline: 0;
     }
 }
+
+
+/* speedy005 — Global WebIF layout repair: normal flow, no clipped controls. */
+@media screen {
+ html, body { height: auto !important; max-height: none !important; min-height: 100%; overflow-y: auto !important; }
+ body { display: block !important; }
+ #content, #main, #subnav, #mainmenu, #nav, form, fieldset {
+   height: auto !important; max-height: none !important; overflow: visible !important;
+ }
+ #content { display: flow-root; padding-bottom: 1.5rem; }
+ table, tbody, tr, td, th { height: auto !important; max-height: none !important; }
+ td, th { vertical-align: middle; overflow: visible !important; }
+ table { position: static !important; inset: auto !important; }
+ div.footer, #footer, footer { position: static !important; inset: auto !important; clear: both; height: auto !important; max-height: none !important; overflow: visible !important; padding: .6rem .75rem; margin-top: 1rem; }
+ div.footer .top_link { position: static !important; }
+ #filesubmit, #filename, #addnewservice, #servicesedit, .configcontrol, td.configcolsave, td.subheadline { height: auto !important; max-height: none !important; overflow: visible !important; }
+ td.configcolsave, .configcontrol, #filesubmit { padding-block: .65rem; }
+ button, input:is([type=button],[type=submit],[type=reset]):not(#inc):not(#dec), input[type=file], select:not([multiple]), input:not([type]), input:is([type=text],[type=password],[type=number],[type=search],[type=email],[type=url]) {
+   box-sizing: border-box !important; height: auto !important; min-height: 2.6em !important; max-height: none !important; line-height: 1.4 !important; padding-block: .45em !important; vertical-align: middle; margin-block: .25rem !important;
+ }
+ button, input:is([type=button],[type=submit],[type=reset]):not(#inc):not(#dec) { width: auto !important; min-width: 0 !important; max-width: none !important; padding-inline: .85em !important; white-space: nowrap; }
+ td.subheadline input[type=button] { float: none; }
+ #inc, #dec { box-sizing: border-box; height: auto !important; min-height: 1.7em; line-height: 1.2; }
+ textarea { box-sizing: border-box; min-height: 3em; line-height: 1.45; }
+ #nav li.pollselect { position: relative; inset: auto; }
+ #mainmenu li, #nav li { vertical-align: middle; }
+}
