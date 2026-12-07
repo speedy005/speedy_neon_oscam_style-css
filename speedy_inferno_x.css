@@ -2444,3 +2444,57 @@ textarea { line-height: 1.45; min-height: 3em; }
  #nav li.pollselect { position: relative; inset: auto; }
  #mainmenu li, #nav li { vertical-align: middle; }
 }
+
+/* speedy005 — Sonderbedienelemente und schmale Fenster */
+@media screen {
+ #nav li.pollselect { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .3rem; position: relative; inset: auto; max-width: 100%; margin: .25rem .4rem; white-space: normal; }
+ input.pintervall, input#picolor { box-sizing: border-box !important; width: 4.5rem !important; min-width: 4.5rem !important; max-width: 4.5rem !important; height: 2.5rem !important; min-height: 2.5rem !important; padding: .2rem .3rem !important; margin: 0 !important; text-align: center; font-size: 1rem; line-height: 1.4 !important; }
+ #inc, #dec { box-sizing: border-box !important; width: 2.5rem !important; min-width: 2.5rem !important; max-width: 2.5rem !important; height: 2.5rem !important; min-height: 2.5rem !important; padding: 0 !important; margin: 0 !important; font-size: 1.15rem; line-height: 1.2 !important; text-align: center; vertical-align: middle; }
+ #nav li ul.dropdown_nav li a { padding: .45em .65em; }
+ #nav li ul.dropdown_nav { top: 100%; z-index: 1300; }
+ input[type=checkbox], input[type=radio] { flex-shrink: 0; vertical-align: middle; }
+ td.configcolsave input[type=submit], .configcontrol input[type=submit] { max-width: 100% !important; }
+ textarea { max-width: 100%; }
+ #mainmenu a, #nav a { overflow-wrap: anywhere; }
+}
+
+/* speedy005 — SERVICES: theme contrast for service list and editor. */
+@media screen {
+  :is(#servicesedit, table.services, table.configservices, table:has(#addnewservice)) tr > td:not(.subheadline) {
+    background: var(--flaeche-50) !important;
+    color: var(--text) !important;
+    border-color: var(--border);
+  }
+  :is(#servicesedit, table.services, table.configservices, table:has(#addnewservice)) tr:nth-child(even) > td:not(.subheadline) {
+    background: var(--flaeche-51) !important;
+  }
+  :is(#servicesedit, table.services, table.configservices, table:has(#addnewservice)) tr:hover > td:not(.subheadline) {
+    background: var(--flaeche-52) !important;
+    color: var(--text) !important;
+  }
+  :is(#servicesedit, table.services, table.configservices, table:has(#addnewservice)) td a:any-link { color: var(--ice) !important; }
+  :is(#servicesedit, table.services, table.configservices, table:has(#addnewservice)) td a:hover { color: var(--schrift-01) !important; }
+}
+
+/* speedy005 — SERVICES: readable SID details, independent of legacy colors. */
+@media screen {
+  div.sidlist {
+    color: var(--text) !important;
+    background: var(--panel-deep) !important;
+    border: 1px solid var(--border) !important;
+    text-shadow: none !important;
+    line-height: 1.5;
+    padding: .65rem;
+    overflow-wrap: anywhere;
+  }
+  div.sidlist :is(div, span, p, pre, code, b, strong, td, th, font) {
+    color: var(--text) !important;
+    text-shadow: none !important;
+  }
+  div.sidlist a:any-link { color: var(--ice) !important; }
+  div.sidlistclose a:any-link, div.sidlist div.sidlistclose a:any-link {
+    color: var(--schrift-01) !important;
+    background: var(--flaeche-04) !important;
+    text-shadow: none !important;
+  }
+}
