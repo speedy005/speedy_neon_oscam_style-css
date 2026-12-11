@@ -1,6 +1,6 @@
 # ⚡ Speedy OSCam WebIF 3D – Theme Collection
 
-**15 STYLES · ONE OSCAM · UNLIMITED PERSONALITY**
+**25 STYLES · ONE OSCAM · UNLIMITED PERSONALITY**
 
 ![Speedy Neon WebIF 3D – design preview](speedy-neon-preview.png)
 
@@ -10,13 +10,23 @@
 
 ---
 
+## 🔥 NEW – Speedy WebIF Extreme Collection
+
+**10 NEW DESIGNS · EXTREME COLORS · UNIQUE BANNERS**
+
+![Speedy WebIF Extreme Collection](Speedy-Extreme-Banner-Vorschau.png)
+
+---
+
 ## 🇩🇪 Deutsch
 
 **Dein OSCam. Deine Farben. Dein Style.**
 
-Verwandle dein OSCam-WebIF in eine futuristische Kommandozentrale mit spektakulären 3D-Bannern, leuchtenden Neon-Akzenten und edlen Metallic-Oberflächen.
+Verwandle dein OSCam-WebIF in eine futuristische Kommandozentrale mit spektakulären Bannern, leuchtenden Neon-Akzenten, edlen Metallic-Oberflächen und beeindruckenden 3D-Effekten.
 
-### 🎨 15 Designs – 15 Persönlichkeiten
+### 🎨 25 Designs – 25 Persönlichkeiten
+
+#### ⚡ Original 3D Collection
 
 | Design | Farbwelt | CSS-Datei |
 |---|---|---|
@@ -36,9 +46,26 @@ Verwandle dein OSCam-WebIF in eine futuristische Kommandozentrale mit spektakul�
 | 💙 Royal Blue | Königsblau, Gold | [CSS](speedy_royal_blue.css) |
 | 💎 Black Diamond | Diamantschwarz, Platin | [CSS](speedy_black_diamond.css) |
 
+#### 🔥 Extreme Collection – NEW
+
+| Design | Farbwelt & Motiv | CSS-Datei |
+|---|---|---|
+| 🐉 Dragon Fury | Rot, Schwarz, Drache | [CSS](speedy_dragon_fury.css) |
+| ⚡ Thunder Strike | Elektroblau, Blitze | [CSS](speedy_thunder_strike.css) |
+| 🌌 Galactic Nova | Violett, Türkis, Galaxie | [CSS](speedy_galactic_nova.css) |
+| 🔥 Phoenix Rising | Gold, Rot, Phönix | [CSS](speedy_phoenix_rising.css) |
+| ☢️ Nuclear Reactor | Neongelb, Schwarz, Reaktor | [CSS](speedy_nuclear_reactor.css) |
+| 🦾 Cyber Terminator | Chrom, Rot, Roboter | [CSS](speedy_cyber_terminator.css) |
+| 💎 Emerald Crystal | Smaragdgrün, Kristalle | [CSS](speedy_emerald_crystal.css) |
+| 🏙️ Tokyo Nights | Neonpink, Blau, Cyberpunk | [CSS](speedy_tokyo_nights.css) |
+| 🪐 Dark Matter | Schwarz, Violett, Weltraum | [CSS](speedy_dark_matter.css) |
+| 🦂 Scorpion X | Kupfer, Orange, Skorpion | [CSS](speedy_scorpion_x.css) |
+
 ### 🚀 Highlights
 
-- 15 individuelle Designs mit eingebetteten 3D-Bannern
+- 25 individuelle WebIF-Designs
+- 15 Original-Designs mit eingebetteten 3D-Bannerbildern
+- 10 Extreme-Designs mit individuellen eingebetteten SVG-Bannern
 - Chrom-, Metallic- und Neon-Effekte
 - Moderne 3D-Menüs, Buttons, Tabellen und Tooltips
 - Zentral einstellbare Farbpaletten mit deutschen Kommentaren
@@ -50,22 +77,27 @@ Verwandle dein OSCam-WebIF in eine futuristische Kommandozentrale mit spektakul�
 - Keine zusätzlichen Bilddateien erforderlich
 - Keine Quellcodeänderungen bei externer CSS-Nutzung
 
-### 🛠️ OSCam Patch Manager New 2.4.9
+### 🛠️ OSCam Patch Manager New 2.5.4
 
-**Coming soon – WebIF Style Manager**
+**WebIF Style Manager – Jetzt verfügbar!**
+
+Verwalte deine Lieblingsdesigns komfortabel direkt im OSCam Patch Manager New.
 
 - Automatischer Abruf aller verfügbaren GitHub-Styles
-- Unterstützung eigener CSS-Dateien
-- Geplante lokale Live-Vorschau
-- FTP-/SFTP-Übertragung direkt auf den Receiver
+- Unterstützung eigener lokaler CSS-Dateien
+- Integrierte lokale Designvorschau
+- FTP-, FTPS- und SFTP-Übertragung direkt auf den Receiver
 - Unbegrenzte Receiver-Profile
+- Verbindungstest und Verzeichnisauswahl
 - Backup und Wiederherstellung
-- Automatischer CSS-Austausch im OSCam-Quellordner
-- Standard-OSCam, EMU 802 und EMU 803
-- Fest eingebettete Designs beim Kompilieren
-- Keine zusätzlichen CSS-Patches erforderlich
+- Sichere Speicherung der Zugangsdaten
+- Optionale Integration des WebIF-Designs in EMU-Patches
+- Unterstützung für EMU 802 und EMU 803 bei der Patch-Erstellung
+- Fest eingebettete Designs beim Kompilieren über entsprechend vorbereitete Quellen
+- Keine separaten CSS-Patches erforderlich
+- Mehrsprachige Benutzeroberfläche
 
-[OSCam Patch Manager New](https://github.com/speedy005/oscam_patch_manager_new)
+[OSCam Patch Manager New](https://github.com/speedy005/oscam_patch_manager_new) · [Version 2.5.4](https://github.com/speedy005/oscam_patch_manager_new/releases/tag/v2.5.4)
 
 ### 📥 Manuelle Installation
 
@@ -78,9 +110,31 @@ Verwandle dein OSCam-WebIF in eine futuristische Kommandozentrale mit spektakul�
 httpcss = /etc/tuxbox/config/oscam/speedy_neon.css
 ```
 
+Beispiel für ein Design der neuen Extreme Collection:
+
+```ini
+[webif]
+httpcss = /etc/tuxbox/config/oscam/speedy_dragon_fury.css
+```
+
 Den Pfad und Dateinamen entsprechend deiner Installation anpassen.
 
 OSCam neu starten und anschließend im Browser **Strg + F5** drücken.
+
+### 🎨 Individuelle Anpassungen
+
+Die zentralen CSS-Variablen ermöglichen individuelle Anpassungen der Farben, Bannerhöhe und DVBAPI-Icongröße.
+
+```css
+--banner-sichtbarkeit: grid;
+--banner-hoehe: 180px;
+```
+
+Mit `none` anstelle von `grid` kann das Banner ausgeblendet werden.
+
+### ℹ️ Teststatus
+
+Die 15 ursprünglichen Designs wurden bereits in WebIF-Vorschauen geprüft. Die zehn neuen Extreme-Designs wurden auf grundlegende CSS-Syntax und SVG-Darstellung geprüft. Die praktische Abnahme der neuen Designs im laufenden OSCam-WebIF steht noch aus.
 
 ---
 
@@ -88,9 +142,11 @@ OSCam neu starten und anschließend im Browser **Strg + F5** drücken.
 
 **Your OSCam. Your colors. Your style.**
 
-Transform your OSCam WebIF into a futuristic control center featuring spectacular 3D banners, glowing neon accents and premium metallic surfaces.
+Transform your OSCam WebIF into a futuristic control center featuring spectacular banners, glowing neon accents, premium metallic surfaces and impressive 3D effects.
 
-### 🎨 15 Unique Themes
+### 🎨 25 Unique Themes
+
+#### ⚡ Original 3D Collection
 
 | Theme | Color scheme | CSS file |
 |---|---|---|
@@ -110,9 +166,26 @@ Transform your OSCam WebIF into a futuristic control center featuring spectacula
 | 💙 Royal Blue | Royal blue, gold | [CSS](speedy_royal_blue.css) |
 | 💎 Black Diamond | Diamond black, platinum | [CSS](speedy_black_diamond.css) |
 
+#### 🔥 Extreme Collection – NEW
+
+| Theme | Color scheme & motif | CSS file |
+|---|---|---|
+| 🐉 Dragon Fury | Red, black, dragon | [CSS](speedy_dragon_fury.css) |
+| ⚡ Thunder Strike | Electric blue, lightning | [CSS](speedy_thunder_strike.css) |
+| 🌌 Galactic Nova | Violet, turquoise, galaxy | [CSS](speedy_galactic_nova.css) |
+| 🔥 Phoenix Rising | Gold, red, phoenix | [CSS](speedy_phoenix_rising.css) |
+| ☢️ Nuclear Reactor | Neon yellow, black, reactor | [CSS](speedy_nuclear_reactor.css) |
+| 🦾 Cyber Terminator | Chrome, red, robot | [CSS](speedy_cyber_terminator.css) |
+| 💎 Emerald Crystal | Emerald green, crystals | [CSS](speedy_emerald_crystal.css) |
+| 🏙️ Tokyo Nights | Neon pink, blue, cyberpunk | [CSS](speedy_tokyo_nights.css) |
+| 🪐 Dark Matter | Black, violet, outer space | [CSS](speedy_dark_matter.css) |
+| 🦂 Scorpion X | Copper, orange, scorpion | [CSS](speedy_scorpion_x.css) |
+
 ### 🚀 Features
 
-- 15 unique themes with embedded 3D banners
+- 25 unique WebIF themes
+- 15 original themes with embedded 3D banner images
+- 10 Extreme themes with unique embedded SVG banners
 - Stunning chrome, metallic and neon effects
 - Modern 3D menus, buttons, tables and tooltips
 - Centrally customizable color palettes
@@ -124,22 +197,27 @@ Transform your OSCam WebIF into a futuristic control center featuring spectacula
 - No additional image files required
 - No source code modifications required for external CSS usage
 
-### 🛠️ OSCam Patch Manager New 2.4.9
+### 🛠️ OSCam Patch Manager New 2.5.4
 
-**Coming soon – WebIF Style Manager**
+**WebIF Style Manager – Now Available!**
+
+Manage your favorite WebIF themes directly within OSCam Patch Manager New.
 
 - Automatic GitHub theme discovery
 - Custom local CSS support
-- Planned local live theme preview
-- Direct FTP/SFTP receiver uploads
+- Integrated local theme preview
+- Direct FTP, FTPS and SFTP receiver uploads
 - Unlimited receiver profiles
+- Connection testing and directory selection
 - Backup and restoration
-- Automatic CSS replacement in the OSCam source directory
-- Standard OSCam, EMU 802 and EMU 803 support
-- Compile OSCam with your favorite theme directly embedded
-- No additional CSS patches required
+- Secure credential storage
+- Optional WebIF theme integration into EMU patches
+- EMU 802 and EMU 803 patch generation support
+- Compile OSCam with your favorite theme embedded using appropriately prepared sources
+- No separate CSS patches required
+- Multilingual user interface
 
-[OSCam Patch Manager New](https://github.com/speedy005/oscam_patch_manager_new)
+[OSCam Patch Manager New](https://github.com/speedy005/oscam_patch_manager_new) · [Version 2.5.4](https://github.com/speedy005/oscam_patch_manager_new/releases/tag/v2.5.4)
 
 ### 📥 Manual Installation
 
@@ -152,9 +230,31 @@ Transform your OSCam WebIF into a futuristic control center featuring spectacula
 httpcss = /etc/tuxbox/config/oscam/speedy_neon.css
 ```
 
+Example using a theme from the new Extreme Collection:
+
+```ini
+[webif]
+httpcss = /etc/tuxbox/config/oscam/speedy_dragon_fury.css
+```
+
 Adjust the path and filename to match your installation.
 
 Restart OSCam and press **Ctrl + F5** in your browser.
+
+### 🎨 Customization
+
+Central CSS variables allow you to customize colors, banner height and DVBAPI icon size.
+
+```css
+--banner-sichtbarkeit: grid;
+--banner-hoehe: 180px;
+```
+
+Set the banner visibility to `none` instead of `grid` to hide the banner.
+
+### ℹ️ Testing Status
+
+The original 15 themes have been tested in WebIF previews. The ten new Extreme themes have passed basic CSS syntax and SVG rendering checks. Practical testing of the new themes in a running OSCam WebIF is still pending.
 
 ---
 
@@ -162,11 +262,18 @@ Restart OSCam and press **Ctrl + F5** in your browser.
 
 - Original stylesheet and authorship: **Kitte888**
 - Speedy WebIF 3D designs and modifications: **speedy005**
+- Speedy WebIF Extreme Collection: **speedy005**
+
+Respect and appreciation for the original work.
 
 ---
 
-**15 DESIGNS. ONE CONTROL CENTER.**
+**25 DESIGNS. ONE CONTROL CENTER.**
 
 **CHOOSE YOUR STYLE. FEEL THE POWER.**
 
+🔥 **ORIGINAL 3D COLLECTION × EXTREME COLLECTION** 🔥
+
 ⚡ **SPEEDY OSCAM WEBIF 3D** ⚡
+
+❤️ Made with passion by speedy005.
