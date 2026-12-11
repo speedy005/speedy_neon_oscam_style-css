@@ -1,0 +1,2503 @@
+/* speedy_dark_matter.css — WebIF design by speedy005. Original stylesheet and authorship: Kitte888. */
+/* Zentrale Farbpalette. Änderungen hier wirken auf das gesamte WebIF. */
+:root {
+    /* Cyberpunk-Banner zwischen den Menüleisten */
+    --banner-sichtbarkeit: grid; /* grid = sichtbar, none = ausgeblendet */
+    --banner-hoehe: 180px; /* Höhe des Banners */
+    /* Bannerbild ist eingebettet; seine Motivfarben sind fest. */
+    --banner-grund: #0d0b12; /* Dunkler Grundton */
+    --banner-cyan: #a599c8; /* Eisblau für Leiterbahnen und Lichtschein */
+    --banner-orange: #d753f1; /* Orange für Funken und Kantenlicht */
+    --banner-metall-licht: #f6f5f8; /* Lichtkante der Metallschrift */
+    --banner-metall-mitte: #bab3ce; /* Mittlerer Metallton */
+    --banner-metall-schatten: #483f62; /* Dunkle Facette der Metallschrift */
+    --dvbapi-icon-breite: clamp(3.6rem, 2.7rem + 0.99vw, 4.40rem); /* Responsive DVBAPI-Iconbreite, Höhe folgt dem Seitenverhältnis */
+    --log-schrift: #00ff00; /* Standardschrift im Live-Log und Status-Log */
+    --log-schwarz: #000; /* Reines Schwarz für Live-Log und Status-Log */
+    --transparent: transparent; /* Durchsichtige Flächen und Übergänge */
+    --base: #0e0c13; /* Grundfarbe hinter dem WebIF */
+    --panel: #1c1826; /* Dunkle Oberfläche für Bereiche */
+    --panel-deep: #15121d; /* Vertiefte Oberfläche und Auswahlfelder */
+    --panel-raised: #252133; /* Erhöhte Oberfläche */
+    --border: #3a3350; /* Standardfarbe für Trennlinien und Rahmen */
+    --text: #edebf3; /* Helle Grundschrift */
+    --muted: #b1aac8; /* Gedämpfte Schrift für Zusatzinformationen */
+    --ice: #b7aed2; /* Eisblau für Links und Fokus */
+    --cyan: #887bad; /* Türkiser Akzent für Bedienelemente */
+    --warm: #e17ff5; /* Oranger Akzent für Hinweise */
+    --error: #ff8da0; /* Rosa für Fehlerzustände */
+    --good: #91f0c4; /* Mintgrün für positive Zustände */
+    --flaeche-01: #312b44; /* Hintergrund oder Verlauf */
+    --schrift-01: #ffffff; /* Schrift- oder Statusfarbe */
+    --flaeche-02: #383838; /* Hintergrund oder Verlauf */
+    --schrift-02: #ff0000; /* Schrift- oder Statusfarbe */
+    --schrift-03: #00ff00; /* Schrift- oder Statusfarbe */
+    --schrift-04: #4d4072; /* Schrift- oder Statusfarbe */
+    --schrift-05: #66598c; /* Schrift- oder Statusfarbe */
+    --schrift-06: #6d5ba4; /* Schrift- oder Statusfarbe */
+    --rahmen-01: #71629d; /* Rahmen- oder Fokusfarbe */
+    --flaeche-03: #050505; /* Hintergrund oder Verlauf */
+    --schrift-07: #ffFF00; /* Schrift- oder Statusfarbe */
+    --schrift-08: rgba(0,0,0,.1); /* Schrift- oder Statusfarbe */
+    --flaeche-04: #CC0000; /* Hintergrund oder Verlauf */
+    --flaeche-05: #00AA00; /* Hintergrund oder Verlauf */
+    --flaeche-06: #d2d1d7; /* Hintergrund oder Verlauf */
+    --flaeche-07: #00ff7f; /* Hintergrund oder Verlauf */
+    --flaeche-08: #a69bc7; /* Hintergrund oder Verlauf */
+    --flaeche-09: #ffd700; /* Hintergrund oder Verlauf */
+    --flaeche-10: #FF4040; /* Hintergrund oder Verlauf */
+    --flaeche-11: #c813ec; /* Hintergrund oder Verlauf */
+    --flaeche-12: #6d5ba4; /* Hintergrund oder Verlauf */
+    --flaeche-13: #3d3d40; /* Hintergrund oder Verlauf */
+    --flaeche-14: #6d5ba4; /* Hintergrund oder Verlauf */
+    --schrift-09: #0f042f; /* Schrift- oder Statusfarbe */
+    --schrift-10: #FAFAFA; /* Schrift- oder Statusfarbe */
+    --flaeche-15: #333333; /* Hintergrund oder Verlauf */
+    --flaeche-16: #838383; /* Hintergrund oder Verlauf */
+    --flaeche-17: #00a000; /* Hintergrund oder Verlauf */
+    --flaeche-18: #000A00; /* Hintergrund oder Verlauf */
+    --schrift-11: #111111; /* Schrift- oder Statusfarbe */
+    --flaeche-19: #2F2; /* Hintergrund oder Verlauf */
+    --schatten-01: #d4cfe522; /* Rahmentiefe und Leuchteffekt */
+    --schatten-02: #0a080e99; /* Rahmentiefe und Leuchteffekt */
+    --schatten-03: #0a090e; /* Rahmentiefe und Leuchteffekt */
+    --schatten-04: #0008; /* Rahmentiefe und Leuchteffekt */
+    --flaeche-20: #493f662e; /* Hintergrund oder Verlauf */
+    --flaeche-21: #9815b31c; /* Hintergrund oder Verlauf */
+    --flaeche-22: #6d60960b; /* Hintergrund oder Verlauf */
+    --flaeche-23: #1d1928; /* Hintergrund oder Verlauf */
+    --flaeche-24: #151518; /* Hintergrund oder Verlauf */
+    --flaeche-25: #433b5c; /* Hintergrund oder Verlauf */
+    --schrift-12: #e6e3ef; /* Schrift- oder Statusfarbe */
+    --textschatten-01: #050507; /* Schatten hinter Schrift */
+    --textschatten-02: #8d80b24d; /* Schatten hinter Schrift */
+    --rahmen-02: #594e7b; /* Rahmen- oder Fokusfarbe */
+    --flaeche-26: #54497326; /* Hintergrund oder Verlauf */
+    --flaeche-27: #a011bc26; /* Hintergrund oder Verlauf */
+    --flaeche-28: #ada5c608; /* Hintergrund oder Verlauf */
+    --flaeche-29: #352e48; /* Hintergrund oder Verlauf */
+    --flaeche-30: #1b1725; /* Hintergrund oder Verlauf */
+    --flaeche-31: #14111b; /* Hintergrund oder Verlauf */
+    --schatten-05: #bdb5d635; /* Rahmentiefe und Leuchteffekt */
+    --schatten-06: #09080d; /* Rahmentiefe und Leuchteffekt */
+    --flaeche-32: #241f31; /* Hintergrund oder Verlauf */
+    --flaeche-33: #14121c; /* Hintergrund oder Verlauf */
+    --rahmen-03: #ac2dc5; /* Rahmen- oder Fokusfarbe */
+    --flaeche-34: #352e48; /* Hintergrund oder Verlauf */
+    --flaeche-35: #1d1928; /* Hintergrund oder Verlauf */
+    --flaeche-36: #16131e; /* Hintergrund oder Verlauf */
+    --rahmen-04: #50466d; /* Rahmen- oder Fokusfarbe */
+    --schatten-07: #0b090f; /* Rahmentiefe und Leuchteffekt */
+    --schatten-08: #08070c88; /* Rahmentiefe und Leuchteffekt */
+    --schrift-13: #f2c8fb; /* Schrift- oder Statusfarbe */
+    --rahmen-05: #c135dd; /* Rahmen- oder Fokusfarbe */
+    --flaeche-37: #5e1a6c; /* Hintergrund oder Verlauf */
+    --flaeche-38: #1d1928; /* Hintergrund oder Verlauf */
+    --flaeche-39: #1c1c1f; /* Hintergrund oder Verlauf */
+    --schatten-09: #2f0a36; /* Rahmentiefe und Leuchteffekt */
+    --schatten-10: #d13aef3f; /* Rahmentiefe und Leuchteffekt */
+    --flaeche-40: #4c4268; /* Hintergrund oder Verlauf */
+    --flaeche-41: #2f2940; /* Hintergrund oder Verlauf */
+    --schatten-11: #9689be66; /* Rahmentiefe und Leuchteffekt */
+    --flaeche-42: #242031; /* Hintergrund oder Verlauf */
+    --flaeche-43: #100e16; /* Hintergrund oder Verlauf */
+    --rahmen-06: #4b4266; /* Rahmen- oder Fokusfarbe */
+    --schatten-12: #b9b0d422; /* Rahmentiefe und Leuchteffekt */
+    --schatten-13: #0a090e89; /* Rahmentiefe und Leuchteffekt */
+    --flaeche-44: #211d2e; /* Hintergrund oder Verlauf */
+    --flaeche-45: #181520; /* Hintergrund oder Verlauf */
+    --flaeche-46: #191623; /* Hintergrund oder Verlauf */
+    --flaeche-47: #38314d; /* Hintergrund oder Verlauf */
+    --flaeche-48: #252133; /* Hintergrund oder Verlauf */
+    --flaeche-49: #211d2d; /* Hintergrund oder Verlauf */
+    --rahmen-07: #4a4165; /* Rahmen- oder Fokusfarbe */
+    --flaeche-50: #1c1927; /* Hintergrund oder Verlauf */
+    --schatten-14: #c4bdda09; /* Rahmentiefe und Leuchteffekt */
+    --flaeche-51: #231e30; /* Hintergrund oder Verlauf */
+    --schrift-14: #f6f5f8; /* Schrift- oder Statusfarbe */
+    --flaeche-52: #2c263c; /* Hintergrund oder Verlauf */
+    --schatten-15: #8d82af; /* Rahmentiefe und Leuchteffekt */
+    --schatten-16: #8579a930; /* Rahmentiefe und Leuchteffekt */
+    --schatten-17: #9c8fc1; /* Rahmentiefe und Leuchteffekt */
+    --schatten-18: #9c8fc130; /* Rahmentiefe und Leuchteffekt */
+    --schatten-19: #ff886d; /* Rahmentiefe und Leuchteffekt */
+    --schatten-20: #ff886d30; /* Rahmentiefe und Leuchteffekt */
+    --schrift-15: #ffb9bb; /* Schrift- oder Statusfarbe */
+    --flaeche-53: #201c2b; /* Hintergrund oder Verlauf */
+    --flaeche-54: #2b253b; /* Hintergrund oder Verlauf */
+    --flaeche-55: #282339; /* Hintergrund oder Verlauf */
+    --schrift-16: #ffd1d7; /* Schrift- oder Statusfarbe */
+    --leuchten-01: #8d7eb879; /* Lichtschein des Symbols */
+    --flaeche-56: #37304b; /* Hintergrund oder Verlauf */
+    --flaeche-57: #1d1a28; /* Hintergrund oder Verlauf */
+    --rahmen-08: #a49bbf; /* Rahmen- oder Fokusfarbe */
+    --flaeche-58: #241f31; /* Hintergrund oder Verlauf */
+    --flaeche-59: #16131e; /* Hintergrund oder Verlauf */
+    --rahmen-09: #594e7a; /* Rahmen- oder Fokusfarbe */
+    --flaeche-60: #3e3755; /* Hintergrund oder Verlauf */
+    --flaeche-61: #252133; /* Hintergrund oder Verlauf */
+    --schatten-21: #09080d; /* Rahmentiefe und Leuchteffekt */
+    --flaeche-62: #51476e; /* Hintergrund oder Verlauf */
+    --flaeche-63: #332d46; /* Hintergrund oder Verlauf */
+    --flaeche-64: #1e1a29; /* Hintergrund oder Verlauf */
+    --flaeche-65: #14111b; /* Hintergrund oder Verlauf */
+    --rahmen-10: #72397e; /* Rahmen- oder Fokusfarbe */
+    --flaeche-66: #3e2b42; /* Hintergrund oder Verlauf */
+    --flaeche-67: #222225; /* Hintergrund oder Verlauf */
+    --schrift-17: #1f0325; /* Schrift- oder Statusfarbe */
+}
+
+@layer legacy {
+/* <!--OSCam;1106145951;smod;11572;--> */
+/* ################################# GENERAL SETTINGS FOR DESKTOPS AND MOBILE ################################# */
+
+
+/* ---------------------------------- nav a margin ändern für kleiner auflösung ----------------------------------------- */
+
+/* in 3 Basic Hintergrund                             , schrift Restart , Text für Files und Scripst */
+
+/* in 4  Links                                        ,Tabellen schrift farbe vorne , Tooltip , Info  , Debug Zahlen */
+
+/* in 5  Main Menu                                    , obere Reihe Buttoms */
+
+/* in 6  Subnav                                       , untere Reihe Buttoms */
+
+/*       footer                                       , untere balken  */
+
+/* in 7  Tabelle allgemein für alle                   ,Tabellen */
+/* in 8  Tabelle TH sind die spalten                  ,          */
+/* in 9  Tabelle TR sind die spalten                  ,icons farbe an aus selected          */
+
+/* in 11 Div                                          ,Logfile    */
+
+/* in 12 textaera                                     , alle buttoms , icons form , eingabe zeilen   */
+
+/* #####################      im Notepad so suchen , markieren und auf suchen gehen  #####################  */
+
+/* ------------------------------------------------- == ICONS == --------------------------------------------------------------------- */
+/* ------------------------------------------------- == Oscam Logo beispiel der befehle == ------------------------------------------- */
+/* ------------------------------------------------- == LIVE_LOG == ------------------------------------------- */
+/* ------------------------------------------------- == ICONS == ------------------------------------------- */
+/* ------------------------------------------------- == ICONS == ------------------------------------------- */
+/* ------------------------------------------------- == ICONS == ------------------------------------------- */
+
+/* um diesen befehl zu nehmen !important; , position mit absolut */
+
+/* ======================================================================================================================================================================================================================= */
+
+
+/* ********************************************************************************************* 1. RESET ********************************************************************************************************** */
+* {margin:0;padding:0}
+
+/* ***************************************************************************************** 2. BASIC DIVISION PAGES *********************************************************************************************** */
+
+
+/* footer.html */
+
+/* footer.html */
+
+
+/* für 1920 x 1080 */
+@media screen and (min-width: 1600px) and (max-width: 2480px) {
+
+/* ---------------------------------------------  2 reihe buttoms abstand ---------------------------------------------- */
+
+#nav a {
+	font-size:20px;
+	margin:auto 9px;
+
+
+}
+
+a:link {
+	
+	font-size: 20px;
+}
+
+#mainmenu li {
+	margin-left: 15px;
+	margin-right: 15px;
+	padding: 0px 0px 0px;
+	font-size: 20px;
+
+}
+}
+
+
+ /* für 1300 x 960 */
+
+@media screen and (min-width: 1024px) and (max-width: 1590px) {
+
+
+
+#nav a {
+	font-size:18px;
+	margin:0px;
+
+
+}
+
+a:link {
+	
+	font-size: 15px;
+}
+#mainmenu li {
+	margin-left: 0px;
+	margin-right: 0px;
+	padding: 0px 0px 0px;
+	font-size: 18px;
+
+}
+}
+
+
+/* ******************************************************************************** 3. BASIC SETTINGS - BODY,P,H4 *********************************************************************************************** */
+
+
+/* -------------------------------------------------------------------------   Hintergrund farbe oder von bild schrift groesse -------------------------- */
+body {
+	font-family:Arial;
+	text-align:center;
+
+
+	background:var(--flaeche-01);													/* nicht background-color geht bei smod nicht */
+	color:var(--schrift-01);
+	font-size:17px;
+	text-decoration:none;
+
+}
+
+h2 {
+	font-size:15px;
+	line-height:20px;
+	background:var(--flaeche-02);
+	margin-right:200px;
+	margin-top:0px;
+    margin-block-start:0px;
+    margin-block-end:0px;
+    margin-inline-start:0px;
+    margin-inline-end:0px;
+    font-weight:0;
+	position:absolute;
+	top: 70px;
+	left: 20px;
+	z-index:1555;
+}
+
+/* pre_shutdown.html */
+/* ---------------------------------------------------------------------  Restart Schrift Farbe Text restart oscam ------------------ */
+h4 {
+	font-size:25px;
+	line-height:29px;
+	margin-top:50px;
+	margin-bottom:120px;
+	color:var(--schrift-02)
+}
+
+/* ---------------------------------------------------------------------  Restart Text beim Restart ------------------ */
+/* shutdown.html, autoconf.html */
+p.text-large-red {
+	font-weight:400;
+	font-size:35px;
+	color:var(--schrift-03);
+	margin-top:250px;
+	font-size:35px;
+}
+/* ----------------------------------------------------------------  in Files und Scripts Schrift Farbe Text ------------------ */
+/* file.html, script.html */
+
+/* ---------------------------------------------------------------- in files schrift unten farbe --------------------------------- */
+
+#filesubmit {
+	font-weight:400;
+	font-size:24px;
+	margin: 30px;
+	color:var(--schrift-03);
+}
+
+/* ---------------------------------------------------------------- in files schrift oben farbe --------------------------------- */
+
+#filename {
+	font-weight:400;
+	font-size:24px;
+	margin: 30px;
+	color:var(--schrift-03);
+}
+
+
+#scriptselect {
+    height: 32px;
+	background-color:var(--flaeche-02);
+}
+
+/* ##########################################################################  Beispiel ###################################################################################################################### */
+
+/* ------------------------------------------------------------------ Restart Text Shutdown ------------------------------------------------------------------------------------------------- */
+
+ div.warning {
+
+
+	font-weight:400;                                                  /* schrift dicke */
+	font-size:35px;                                                   /* schrift groesse */
+	color:var(--schrift-03);                                                    /* schrift farbe */
+
+
+}
+
+div.message {
+    font-size: 15px;
+    font-weight: 500;
+    margin: 25px 0;
+
+}
+
+
+/* ##########################################################################  Beispiel ###################################################################################################################### */
+
+
+
+/* readerstats.html for P */
+#text_totalecm {margin-top:10px}
+
+
+/* -------------------------------  Text , wie Proxies , Clients im Status other settings for seubheadline */
+td.subheadline p {
+	float: left;
+	text-align:left;
+	font-size:25px;
+	margin-left:55px;
+	color:var(--schrift-01);
+}
+#filesubmit {
+	height:20px;
+	color:var(--schrift-02);
+ }
+li {
+	list-style:none;
+}
+/* readerstats.html for P */
+#text_totalecm {}
+
+
+
+/* ********************************************************************************* 4. LINKS *********************************************************************************************************************** */
+
+/* --------------------------------------------------------------------  in den tabellen der name vorne schrift farbe config tabelle --------------------- */
+a {
+	text-decoration:none;
+	color:var(--schrift-04);
+
+}
+/* --------------------------------------------------------------------  in den tabellen der name vorne schrift farbe status reader user tabelle , unten im balken , TOP --------------------- */
+
+/* --------------------------------------------------------------------  zahlen debug zweite reihe , top REST , userfiles in files schrift--------------------------------------- */
+a:link {
+	color:var(--schrift-05);
+	
+}
+/* -------------------------------------------------------------------- top im unteren balken  in satus page  nur , Status , Livelog , Config , Reader , User ------------------------------ */
+a:visited {
+	color:var(--schrift-05);
+}
+/* -------------------------------------------------------------------- top im unteren balken  in satus page , mit mouse------------------------------ */
+
+a:hover {
+	color:var(--schrift-03);
+
+}
+/* ---------------------------------------------------  show settings log lines from zahlen --------------------------------------------- */
+a:active {
+	color:var(--schrift-05);
+}
+
+
+
+tr.c a:visited {
+	color:var(--schrift-06);
+}
+tr.c a:active {
+	color:var(--schrift-06);
+}
+
+tr.c a:link {
+	color:var(--schrift-06);
+}
+
+
+tr.c a:hover {
+	color:var(--schrift-03);
+}
+
+
+/* Status-Page AU ON and ACTIVE */
+tr.c td.statuscol5 a:link, tr.c td.statuscol5 a:visited,
+tr.c td.statuscol5 a:hover, tr.c td.statuscol5 a:active {
+	color:var(--schrift-05);
+}
+
+
+
+
+
+
+
+/* logpage_debugmenu.html */
+
+/* --------------------------------------------------------------------------- debug zahlen  ---------------------------------------------- */
+
+a.debugl:link, a.debugl:visited,
+a.debugl:active, a.debugs:link,
+a.debugs:visited, a.debugs:active {
+	margin:0 1px;
+	color:var(--schrift-01);
+
+	font-size: 20px;
+}
+
+/* --------------------------------------------------------------------------- debug zahlen wenn select ---------------------------------------------- */
+
+a.debugl:hover, a.debugs:hover{
+	/* background-color:#A00;
+	color:#FFF; */
+	background-color:var(--schrift-02);
+	color:var(--schrift-01);
+	font-size: 20px;
+}
+
+
+/* module-webif.c  */
+a.debugls:link {
+	padding:1px 2px 2px;
+	background-color:var(--schrift-03);
+	color:var(--schrift-02);
+	font-size: 20px;
+}
+a.debugls:link, a.debugls:visited {
+
+	background-color:var(--schrift-06);
+	color:var(--schrift-01);
+	font-size: 20px;
+}
+
+div.debugmenu, div.logmenu, div.logsizemenu {
+    font-size: 20px;
+    line-height: 16px;
+    margin-top: 10px;
+	color:var(--schrift-01);
+
+}
+
+/* ---------------------------------------------------------------------  Info Fenster wenn man auf die angezeigten karten geht ---------------- */
+
+/* ---------------------------------------------------------------------- Staus AU auf ON hintergrund  farbe --------------------- */
+
+
+/* cccamentitletooltip.html, foundentitlements.html, noentitlements.html and module-webif.c */
+a.tooltip,
+a.tooltip1 {
+	position:relative;
+	cursor:default;
+
+
+
+}
+
+a.tooltip span,
+a.tooltip1 span {
+	display:none;
+	z-index:99;
+		background-color:var(--flaeche-01);
+	color:var(--schrift-01)
+
+}
+/* ---------------------------------------------------------------------- Status Karten Info hintergrund farbe --------------------- */
+
+/* ---------------------------------------------------------------------- schrift farbe AU ON ---------------------------------------------------------------------------------------- */
+a.tooltip {
+	    color: var(--schrift-05);
+
+}
+/* ---------------------------------------------------------------------- schrift farbe Karten anzahl --------------------------------------------------------------------------------- */
+
+a.tooltip1 {
+        color: var(--schrift-05);
+
+
+}
+/* ---------------------------------------------------------------------  Info Fenster wenn man auf die angezeigten karten geht ---------------- */
+
+/* ---------------------------------------------------------------------  Tooltip hintergrund farbe vom Fenster ----------------------------- */
+a:hover span {
+	display:block;
+	position:absolute;
+	top:1em;
+	right:2em;
+	padding:4px;
+	font-weight:normal;
+	text-align:left;
+	background-color:var(--flaeche-01);
+	border:3px solid var(--rahmen-01);
+	color:var(--schrift-01)
+}
+
+
+/* logpage.html */
+#savelog {
+	text-decoration:none
+}
+/* ??? */
+td.statuscol14 a, td.statuscol16 a, td.subheadline a {
+	text-decoration:none
+}
+td.subheadline a {
+	text-decoration:none
+}
+span a {
+	text-align:center
+}
+td.statuscol4 a,
+td.statuscol9 a,
+td.statuscol13 a {
+	text-align:center;
+}
+/* module-webif.c class for services.html */
+div.sidlistclose a {
+	padding:0 3px;
+	color:var(--schrift-01)
+}
+
+
+/* ************************************************************************ 5. MAIN MENU obere Buttom und untere Buttom Reihe *********************************************************************************** */
+
+
+/* checkbox for show/hide main menu
+ * (it is used only for showing main menu on mobile device)
+ * for desktops browser is not used */
+#toggle, #subtoggle, .toggle, .subtoggle {
+	
+	display:none;
+	background: var(--schrift-02);
+	color:var(--schrift-03);
+	}
+/* ID are for creating main menu in menu.html */
+#main {
+	width: 100%;
+	height: 60px;
+	right: 0;
+	left: 0;
+	top: 0;
+	z-index: 1050;
+	background: var(--flaeche-02);
+	border: 0px groove var(--rahmen-01);
+}
+
+/* ------------------------------------------------------------------   hoehe buttoms obere reihe  padding top ausrichten mitte ----------------------------------- */
+
+#mainmenu {
+	height: 10px;
+	padding-top: 10px;
+	display: inline-block;
+	margin-top: 10px;
+	background: var(--flaeche-02);
+	color:var(--rahmen-01);
+}
+/* -------------------------------------------------------------------   schrift groesse breite  buttoms obere reihe mit margin weiter auseinander ----------------------------------- */
+#mainmenu li {
+	display: inline;
+	font-weight: 400;
+	text-transform: uppercase;
+	font-family: Calibri,Arial,Verdana;
+	background: var(--flaeche-02);
+	color:var(--rahmen-01);
+}
+
+
+
+/* -------------------------------------------------------------------   padding groesse buttoms , radius ecken , shadow leucht effekt ,obere reihe mit margin weiter auseinander ----------------------------------- */
+
+li.menu a  {
+	color:var(--rahmen-01);
+	background: var(--flaeche-02);
+	background-color: var(--flaeche-03);
+    border: 2px groove var(--rahmen-01);
+    border-radius: 10px;
+	padding: 3px;
+	box-shadow: 0 0 10px var(--rahmen-01);
+
+}
+/* -------------------------------------------------------------------   schrift farbe buttoms obere reihe beim selectieren mit mouse  ----------------------------------- */
+li.menu:hover a, li.menu_selected:hover a {
+	color:var(--schrift-07);
+	background: var(--flaeche-02);
+	background-color: var(--flaeche-03);
+    border: 2px groove var(--schrift-07);
+    border-radius: 10px;
+	padding: 3px;
+	box-shadow: 0 0 10px var(--schrift-07);
+
+}
+/* -------------------------------------------------------------------   schrift farbe buttoms obere reihe wenn selectiert , also aktives fenster ----------------------------------- */
+li.menu_selected a {
+	color: var(--schrift-03);
+	background: var(--flaeche-02);
+	background-color: var(--flaeche-03);
+    border: 2px groove var(--schrift-03);
+    border-radius: 10px;
+	padding: 3px;
+	box-shadow: 0 0 10px var(--schrift-03);
+
+}
+
+/* ********************************************************************************** 6. SUBNAV *************************************************************************************************** */
+
+
+/* ------------------------------------------------------------------   hoehe untere reihe hintergrund balken ----------------------------------- */
+#subnav {
+	width: 100%;
+	height: 50px;
+	margin-top: 0px;
+	margin-bottom: 0px;
+	z-index: 1050;
+	background: var(--flaeche-02);
+	border: 0px groove var(--rahmen-01);
+	color:var(--rahmen-01);
+
+	-webkit-box-shadow: inset 0 0px 0 var(--schrift-01), 0 0px 0px var(--schrift-08);
+    -moz-box-shadow: inset 0 0px 0 var(--schrift-01), 0 0px 0px var(--schrift-08);
+	border-bottom: 1px solid var(--rahmen-01);
+}
+/* ------------------------------------------------------------------   hoehe buttoms untere reihe in dem balken  hintergrund balken schrift farbe , oscam version Pollintervall  ----------------------------------- */
+#nav {
+	height: 30px;
+	padding-top: 0px;
+	display: inline-block;
+	margin-top: 10px;
+	background: var(--flaeche-02);
+	/*color:#1bade4; */
+	color:var(--schrift-03);
+
+
+}
+div#subnav {
+	 color: var(--schrift-03);
+
+
+}
+ul#nav.configmenu {
+     margin-top: 5px;
+     padding-top: 5px;
+	 color: var(--schrift-03);
+	 background: var(--schrift-06);
+}
+
+#nav li{
+	position:relative;
+
+}
+/* --------------------------------------------------------------------   schrift groesse buttoms untere reihe  ----------------------------------- */
+#nav li {
+	display: inline;
+	margin-left: auto;
+	margin-right: auto;
+	padding: 1px 1px 1px;
+	font-size: 17px;
+	font-weight: 200;
+	text-transform: uppercase;
+	font-family: Calibri,Arial,Verdana;
+	background: var(--flaeche-02);
+}
+/* --------------------------------------------------------------------   schrift groesse farbe  buttoms untere reihe  nicht selectiert ----------------------------------- */
+#nav a {
+	color:var(--rahmen-01);
+	padding:3px 3px;
+	background: var(--schrift-02);
+	font-weight: 200;
+	background-color: var(--flaeche-03);									/* wichtig fuer files , gbox files unter menu */
+}
+
+
+
+#nav li.configmenu > a:hover {
+	color: var(--schrift-07);
+
+}
+
+#nav li.configmenu_selected > a:active {
+	color: var(--schrift-07);
+
+}
+
+
+#nav li.configmenu_selected > a:visited {
+
+	color: var(--schrift-03);
+
+}
+
+#nav li.configmenu_selected > a:hover {
+
+	color: var(--schrift-07);
+
+}
+
+#nav li.configmenu_selected > a:link {
+
+	color: var(--schrift-03);
+
+}
+
+
+
+li.configmenu a {
+	color: var(--rahmen-01);
+	background-color: var(--flaeche-03);
+    border: 2px groove var(--rahmen-01);
+    border-radius: 10px;
+	padding: 5px;
+	box-shadow: 0 0 10px var(--rahmen-01);
+
+}
+li.configmenu_selected a {
+
+
+	background-color: var(--flaeche-03);
+    border: 2px groove var(--schrift-03);
+    border-radius: 10px;
+	padding: 7px;
+	box-shadow: 0 0 10px var(--schrift-03);
+	color: var(--schrift-03);
+
+}
+
+li.configmenu:hover a, li.configmenu_selected:hover a {
+
+	background-color: var(--flaeche-03);
+	border: 2px groove var(--schrift-07);
+    border-radius: 10px;
+	padding: 7px;
+	box-shadow: 0 0 10px var(--schrift-07);
+	z-index: 50;
+	color: var(--schrift-07);
+}
+
+
+
+/* --------------------------------------------------------------------  schrift groesse farbe buttoms untere reihe  Selectiert und Aktiv ----------------------------------- */
+
+
+
+/* ********************************************************************************** Balken unten ********************************************************************************************************************* */
+
+
+
+
+/* footer.html */
+div.footer p {
+	margin-top: 0px;
+	}
+	/* ---------------------------------------------------------------  schrift farbe Balken unten ----------------------------- */
+
+/* -------------------------------------------------------------------  hintergrund farbe Balken unten , als farbe oder tpl datei ----------------------------- */
+div.footer {
+	width:97%;
+	background:var(--flaeche-02);
+	margin-top: 0px;
+	border-top: 3px solid var(--rahmen-01);
+
+	}
+
+div.footer ul {
+	margin-top: 0px;
+	margin-bottom: 0px;
+	background:var(--flaeche-02);
+
+}
+/* --------------------------------------------------------------------  schrift farbe Balken unten ----------------------------- */
+div.footer li {
+	color:var(--schrift-03);
+	margin: auto ;													/* ###############  Abstand ################ */
+}
+
+div.footer b {
+	color:var(--schrift-01);
+}
+
+ul.textfooter {
+	margin:0px 0;
+}
+
+ul.textfooter,  ul.textfooter ul {
+	list-style-type:none;
+}
+
+div.footer .top_link {
+    padding-left: 12px;
+    position: absolute;
+    font-weight: bold;
+    bottom: 5px;
+    left: 7px;
+    z-index: 1500;
+	color:var(--schrift-02);
+}
+
+/* ------------------------------------------------------  INFO FENSTER Readers , User , links Namesfeld und Überschriftszeiel -------------------------- */
+/*  #chart,#main, */
+th.sortable,th,td.subheadline,.visible tbody tr th,td.subheadline input {
+	background:var(--schrift-05);
+}
+
+/* ************************************************************************************ 7. TABLE ************************************************************************************************* */
+
+/* -------------------------------------------------------------------- board spacing abstände zwischen den reihen und background bestimmt die farbe -------------------------------- */
+table {
+	border-spacing: 3px;
+	margin-left: auto;
+	top: -88px;
+	left: 0;
+	width: 1900px;
+	width: 100%;
+	background-color:var(--flaeche-02);
+	margin-top:20px;
+}
+
+/* -------------------------------------------------------------------- STATUS -------------- */
+
+/* ------------------------------------------------------------------------------ kann man mit background die farbe extra bestimmen ------------------ */
+
+/* status.html */
+table.status {
+	width:100%;
+	margin-top:50px;
+	empty-cells:show;
+	background-color:var(--flaeche-02);
+}
+/* Table statusmeminfo	- in status_systeminfo.html
+ * Table statususerinfo	- in status_userinfo.html
+ * Table statuscacheexinfo	- in status_cacheexinfo.html
+ */
+table.statusmeminfo, table.statususerinfo,
+table.statuscacheexinfo {
+	width:100%;
+	white-space:nowrap;
+	margin-top:0px;
+	margin-bottom:0px;
+}
+
+/* ----------------------------------------------------------------- Info tabelle ------------------------------------------------------------ */
+
+div.info {
+    max-width: 1300px;
+    white-space: nowrap;
+    margin: auto ;
+	margin-bottom: 30px;
+}
+
+
+/* ------------------------------------------------------------------------ CONFIG ------- */
+/* for all part in CONFIGURATION item */
+/* include readerconfig.html & user_edit.html */
+table.config {
+	width:85%;
+	max-width:1300px;
+	margin-bottom:70px
+}
+table.config:nth-child(2) td:first-child{
+	width:100%;
+}
+
+/* ----------------------------------------------------------------------- READERS ------- */
+/* readers.html */
+table.readers {
+	width:100%;
+	margin-top:30px;
+}
+/* readerconfig.html */
+table.configreader {
+	width:85%;
+	max-width:1300px;
+	margin-top:30px;
+
+}
+/* entitlements_bit.html, entitlements_cccambit.html */
+table.stats {}
+/* emm.html */
+table.writeemm {
+	width: 98%;
+}
+/* emm_running.html */
+table.emmrunning {}
+/* readerstats.html */
+table.statsbalance td:last-child {
+	line-height:20px;
+	width:125px;
+}
+table.statsbalance td:last-child img.icon {
+	float:right;
+	margin-left:10px;
+}
+table.statsbalance td.subheadline {
+	background-color:var(--schrift-06);
+	color:var(--schrift-03);
+	font-weight:bold;
+}
+table.statsbalance td.subheadline a {
+	color:var(--schrift-02);
+}
+table.statsbalance td.subheadline a:hover {
+	color:var(--schrift-02);
+}
+table.statsbalance tr:hover td.subheadline {
+	background-color:var(--schrift-06);
+}
+
+/* --------------------------------------------------------------------------------- USERS ------- */
+/* userconfig.html */
+table.users {
+	width:100%;
+	margin-top:30px;
+	margin-bottom:0px;
+}
+table.ECM_totals {
+	margin-bottom:20px;
+}
+
+table.user_totals {
+	width:100%;
+
+}
+/* user_edit.html */
+table.configuser {
+	width:85%;
+	max-width:1300px;
+	margin-bottom:50px;
+}
+.users th {
+    font-size: 13px;
+}
+
+
+/* ------------------------------------------------------------------------------- SERVICES ------- */
+/* services.html */
+#addnewservice,#servicesedit, table.configservices {
+
+		width:80%;
+	max-width:1150px;
+	height:106px;
+	text-align:center;
+	color:var(--schrift-02);
+	margin-top:30px;
+
+}
+
+
+/* services_edit.html */
+table.configservices {
+	margin-top:30px;
+}
+
+/* ------- FAILBAN ------- */
+/* failban.html */
+table.failban {
+	color:var(--schrift-03);
+	margin-top:30px;
+}
+
+/* ----------------------------------------------------------------------------------- CACHEEX ------- */
+/* cacheex.html */
+table.cacheex, table#dataTable.stats {
+	width:100%;
+	margin-top:30px;
+	color:var(--schrift-02);
+}
+table#cachexstats {
+	width:60%;
+	white-space:nowrap;
+	margin-top:0px;
+	margin-bottom:0px;
+}
+
+/* ----------------------------------------------------------------------------------- OTHER TABLES ------- */
+/* for settings in configuration of readers and users */
+table.invisible {
+	margin-left:0
+}
+.invisible table {
+	border-spacing:0;
+	margin-left:0;
+}
+table.invisible tr:hover td {
+	background-color: var(--schrift-02) ;
+	color: var(--schrift-03) ;
+}
+/* user_edit.html, readerconfig.html */
+table.subservicetable {
+	width:100%;
+	background-color:var(--schrift-06);
+}
+/* help link readers/useredit/config.html */
+table.config a,
+table.configuser a,
+table.configreader a {
+	cursor:pointer;
+}
+/* ---------------------------------------------------------------------       Status Server ----------------------------------------------- */
+
+tr.s a:hover img.icon {
+     background-color: var(--flaeche-04);
+}
+
+tr.s img.icon, tr.h img.icon {
+     background-color: var(--flaeche-05);
+}
+tr.s td, tr.h td {
+     background-color: var(--flaeche-06);
+}
+
+
+
+
+
+/* ************************************************************************************** 8. TABLE TR ******************************************************************************************************* */
+
+
+/* for entitlement of readers */
+tr.e_valid td, tr.e_expired td, tr.e_header td {
+	font-family:"Courier New", monospace
+}
+/* rowcolors for cacheex rows in cachex depend on status */
+tr.e_valid td {background-color:var(--schrift-06)}
+tr.e_expired td {background-color:var(--schrift-03)}
+
+/* ----------------------------------------------- im staus bei info erste spalte , name sonst wird es weis gemacht ------------------------- */
+tr#headline th, th.sortable, tbody tr th {
+    border-right: 0px solid var(--schrift-01);
+}
+
+
+/* ----------------------------------------------------------------- User farben vom Status tr ist die reihe background hintergrund und color schrift ------------------------------- */
+
+/* ------------------------------------------------------------------- User farben vom Status ------------------------------- */
+tr.online td.usercol6 {background-color:var(--flaeche-07)}
+
+tr.online td {background-color:var(--flaeche-07)}
+tr.offline td {background-color:var(--flaeche-08)}
+tr.expired td {background-color:var(--schrift-02)}
+tr.connected td {background-color:var(--flaeche-09)}
+tr.disabled td {background-color:var(--flaeche-10)}
+
+
+/* colors for status rows in status.html depend on status */
+
+tr.a td {background-color:var(--schrift-02)}
+tr.c td {background-color:var(--schrift-03)}
+/* -----------------------------------------------------------------  status zeile server hintergrund ---------------------- */
+tr.s td, tr.l td,
+tr.n td,tr.h td {background-color:var(--flaeche-09)}
+/* -----------------------------------------------------------------  status zeile Readers hintergrund ---------------------- */
+tr.r td {background-color:var(--flaeche-11)}
+/* ------------------------------------------------------------------- Reader farben vom Status ------------------------------- */
+
+/* tr.idlesec_normal-color td {background-color:#00ff00} */
+tr.idlesec_alert-color td {
+	background-color:var(--flaeche-10) ;
+    z-index:1555;
+}
+
+/* tr.m td {background-color:#0000ff} */
+
+
+/* -----------------------------------------------------------------  status zeile Proxies Clients hintergrund ---------------------- */
+tr.p td, tr.scanusbsubhead td {
+	background-color:var(--flaeche-12);
+     z-index:1500;
+
+}
+/* ------------------------------------------------------------------- Reader farben vom Status ------------------------------- */
+
+/* tr.idlesec_normal-color td {background-color:#00ff00} */
+tr.idlesec_alert-color td {
+	background-color:var(--flaeche-10)  ;
+    z-index:1555;
+}
+
+/* tr.m td {background-color:#0000ff} */
+
+
+/* ----------------------------------------------------------------  wenn man die reihen mit der mouse selectiert , hintergrung und schrift farbe ---------------- */
+
+tr.s:hover td,
+tr.h:hover td,
+tr.r:hover td,
+tr.p:hover td,
+tr.c:hover td,
+tr.m:hover td {
+	background-color:var(--flaeche-13);
+	color:var(--schrift-01);
+
+}
+
+/* Solution for hover in table subservicetable in readerconfig.html and user_edit.html */
+table.configreader tr:nth-child(30):hover td,
+table.configuser tr:nth-child(25):hover td {
+	/*background-color: #D0D0D0;
+	color: #333; */
+	background-color: var(--flaeche-02);
+	color: var(--schrift-03);
+}
+table.subservicetable tr:hover td {
+	/* background-color: #373F46 !important;
+	color: #FFF ; */
+	background-color: var(--flaeche-02) ;
+	color: var(--schrift-03) ;
+}
+
+table.subservicetable {
+	/* background-color: #373F46 !important;
+	color: #FFF ; */
+	background-color: var(--flaeche-02) ;
+	color: var(--schrift-03) ;
+}
+
+/* rowcolors for users rows in unserconfig.html depend on status */
+
+
+
+/* ************************************************************************************** 9. TABLE TH *********************************************************************************************************** */
+
+tbody {
+    display: table-row-group;
+    vertical-align: middle;
+    border-color: inherit;
+	width: 1100px;
+}
+
+
+
+/* -------------------------------------------------- obere reihe mit input feld search ,  Bezeichnugs reihe oben in tabelle , name erstes feld tabelle , in Reader User Status ------------------  */
+th {
+	height:10px;
+	padding:5px;
+	background-color:var(--schrift-05);
+	background: linear-gradient(to bottom,var(--schrift-05) 0%,var(--schrift-05) 34%,var(--schrift-05) 100%);
+	color:var(--schrift-01);
+	text-shadow: 0px 0px 0px var(--log-schwarz);
+}
+th.sortable {
+	height:10px;
+	padding:5px;
+	background-color:var(--schrift-05);
+	background: linear-gradient(to bottom,var(--schrift-05) 0%,var(--schrift-05) 34%,var(--schrift-05) 100%);
+	color:var(--schrift-01);
+	text-shadow: 0px 0px 0px var(--log-schwarz);
+}
+
+
+/* status_cacheexinfo.html, status_systeminfo.html, status_userinfo.html */
+
+/* ----------------------------------------------------------------  Bezeichnungs reihe was ist das für eine spalte ECM Info Fenster ------------------  */
+th.nameinfo {
+	text-transform:uppercase;
+	text-align:left;
+	background-color:var(--schrift-05);
+	background: linear-gradient(to bottom,var(--schrift-05) 0%,var(--schrift-05) 34%,var(--schrift-05) 100%);
+	color:var(--schrift-01);
+}
+
+/* ------------------------------------------------------------ status spalte hide reset ---------------------------------------------- */
+th.statuscol0 {
+	text-align:center;
+	width:0;
+	background-color: var(--schrift-05);
+	background: linear-gradient(to bottom,var(--schrift-05) 0%,var(--schrift-05) 34%,var(--schrift-05) 100%);
+     color: var(--schrift-01);
+}
+
+/* ------------------------------------------------------------ status spalte Online Idle ---------------------------------------------- */
+
+th.statuscol15 {
+	cursor:pointer;
+	background-color: var(--schrift-05);
+	background: linear-gradient(to bottom,var(--schrift-05) 0%,var(--schrift-05) 34%,var(--schrift-05) 100%);
+     color: var(--schrift-01);
+}
+/* readerconfig.html */
+th.withservices, th.notservices, th.lbservices {
+	background-color: var(--schrift-07);
+     color: var(--schrift-02);
+}
+
+/* in readerconfig.html */
+th.withservices, th.notservices, th.lbservices {
+	background-color: var(--flaeche-14);
+     color: var(--schrift-02);
+}
+
+/* ---------------------------------------------------------------------------------------------------------- */
+
+/* th.withservices a, th.notservices a, th.lbservices a {color:#FFCB80 !important}
+th.withservices a:hover, th.notservices a:hover, th.lbservices a:hover {color:#FFF !important} */
+th.withservices a, th.notservices a, th.lbservices a {color:var(--schrift-01) !important}
+th.withservices a:hover, th.notservices a:hover, th.lbservices a:hover {color:var(--schrift-01) !important}
+
+/* **************************************************************************************** 10. TABLE TD ***************************************************************************************************** */
+
+TD.menu_selected {
+     background-color: var(--schrift-02);
+     color: var(--schrift-02);
+     font-size: 14px;
+     font-style: italic;
+     font-weight: bold;
+}
+
+TD.configmenu {
+     background-color: var(--schrift-03);
+     color: var(--schrift-07);
+     font-weight: bold;
+}
+
+TD.configmenu_selected {
+     background-color: var(--schrift-06);
+     color: var(--log-schwarz);
+     font-style: italic;
+     font-weight: bold;
+}
+
+/* ------------------------------------------------------------------  schrift und hintergrund ECM Info spalten und Schrift Tabelle User Reader , raeder  spalten hintergrund --------------------------------- */
+
+td {
+	height:40px;
+	text-align:left;
+	padding:3px;
+	background-color:var(--flaeche-12);
+	color:var(--schrift-09);
+}
+/* services.html */
+#servicesedit td {
+	text-align:center;
+}
+/* readerstatsnotfound.html, readerstatstimeoutbit.html
+ * status_clientheadlinebit.html, status_clientheadlinewith.html
+ * status_pheadline.html, status_rheadline.html
+ */
+ /* ---------------------------------------------------------------------------  Server Readers Proxies Clients Spalten Staus hintergrund und schrift farbe ---------------------- */
+
+td.subheadline {
+	height:10px;
+	border:0;
+	padding:5px;
+	background-color:var(--schrift-05);
+	background: linear-gradient(to bottom,var(--schrift-05) 0%,var(--schrift-05) 34%,var(--schrift-05) 100%);
+	color:var(--schrift-09);
+	text-align:center;
+
+}
+/* default alignment for all rows status.html/userconfig.html/readers.html */
+td.centered,
+td[class*='statuscol'],    /* shorthand notation td[class*='statuscol'] for  td.statuscol0 -  td.statuscol16. */
+td[class*='usercol'],      /* shorthand notation td[class*='usercol'] for  td.usercol0 -  td.usercol25 */
+td[class*='readercol'] {   /* shorthand notation td[class*='readercol'] for  td.readercol0 -  td.readercol18 */
+	text-align:center
+}
+td.statuscol0 {
+	width:10px
+}
+td.statuscol1 {
+	width:0
+}
+/* readerconfig_sidokbit.html */
+td.servicescol1, td.servicescol2, td.servicescol3 {
+	width:30%;
+	border:0;
+	border-spacing:1px
+}
+/* Actionbutton readers.html */
+td.readercol14,td.readercol15,
+td.readercol16 {
+	min-width:22px
+}
+/* width of firstrow in config, readers and users */
+.configfirstrow td:first-child {
+	width:200px
+}
+/* ----------------------------------------------------  felder select mit mouse blockemm extra -------------------------------- */
+
+
+.config tr:last-child:hover td,
+.configuser tr:last-child:hover td,
+.configreader tr:last-child:hover td,
+.writeemm tr:last-child:hover td {
+		background-color:var(--flaeche-13);
+
+}
+
+/* -----------------------------------------------------------------------------  Readers Config User , spalte hintergrund und schrift Farbe wenn mit mouse selectiert ------------------- */
+
+.config tr:hover td,
+.readers tr:hover td,
+.users tr:hover td,
+.configuser tr:hover td,
+#servicesedit tr:hover td,
+.stats tr:hover td,
+.configreader tr:hover td,
+.statsbalance tr:hover td,
+.writeemm tr:hover td,
+.emmrunning tr:hover td,
+.failban tr:hover td {
+	background-color:var(--flaeche-13);
+	color:var(--schrift-01);
+
+}
+/* for settings in configuration of readers and users */
+table.invisible td {
+	font-size:12px;
+}
+table.invisible td:first-child {
+	padding-left:0;
+	width:auto;
+}
+/* --------------------------------------------------------------------------- Config Readers User spalten Text vorne mouse select , auf dem namen und im feld extra farben */
+tr:hover td a {
+	/*color:#FFE180; */
+	color:var(--schrift-03);
+}
+tr:hover td a:hover {
+	/*color:#FFF; */
+	color:var(--schrift-03);
+}
+
+
+
+/* ***************************************************************************************** 11. DIV == LIVE_LOG == *********************************************************************************** */
+
+/* Log status.html, livelog.html, file.html */
+div.log, div#livelog, textarea.editor , div.sidlist {
+	width:95%;
+	max-width: 2300px;
+	margin-left:30px;
+	margin-top:30px;
+	margin-bottom:30px;
+	font-family:"Courier New", monospace;
+	text-align:left;
+	color:var(--schrift-10);
+	border:1px solid var(--schrift-01);
+	background-color:var(--flaeche-02);
+
+	border-radius:3px;
+	text-shadow: 0px 0px 0px var(--log-schwarz);
+
+}
+
+div.log, div#loghistory_div.log {
+	width:95%;
+	max-width:2300px;
+	margin-left:30px;
+	margin-top:30px;
+	margin-bottom:30px;
+	font-family:"Courier New", monospace;
+	text-align:left;
+	color:var(--schrift-10);
+	border:1px solid var(--schrift-01);
+	background-color:var(--flaeche-02);
+
+	border-radius:3px;
+
+}
+
+
+
+/* ----------------------------------------------------------------------------- schrift farbe in Show Settings -------------------------------- */
+#regex {
+  color: var(--schrift-01);
+}
+
+
+
+/* ****************************************************************************************** 12. TEXTAREA,SELECT,INPUT ************************************************************************************* */
+
+/* ---------------------------------------------------------------------------- eingabe felder wie Ident , chid usw -------------------------- */
+textarea {
+	color:var(--schrift-01);
+	background-color:var(--flaeche-02);
+	/* background-image:url(image?i=IC_STEEL); */
+	border:1px solid var(--schrift-01);
+	font-size:15px;
+	margin-left:15px;
+	width:500px;
+	height:50px;
+}
+textarea:focus {
+	border:1px solid var(--schrift-06);
+	margin-left:15px;
+	width:500px;
+	height:50px;
+}
+/* texteditor in file.html */
+textarea.editor {
+	font-size:15px;
+	width:100%;
+	max-width:1500px;
+	height:556px;
+	margin:0 auto 10px;
+	padding:8px 10px
+}
+/* class for textarea ---------------------------  Srvid feld von services im User auf bleistift */
+textarea.bt {
+	width:780px;
+	height:156px;
+	font-size:15px
+
+}
+/* generaly settings for all select */
+
+/* ------------------------------------------------------------------------- eingabe felder mit auswahl , kein text ----------------------------- */
+
+select {
+	color:var(--schrift-01);
+	background-color:var(--flaeche-02);
+	border:1px solid var(--schrift-01);
+	width:300px;
+	height:35px;
+	margin-left:15px;
+}
+/* ------------------------------------------------------------------------- eingabe felder mit auswahl , kein text , wenn selectiert ----------------------------- */
+
+select:focus {
+	color:var(--schrift-10);
+	background-color:var(--flaeche-02);
+	border:2px solid var(--schrift-06);
+	width:300px;
+	height:35px;
+	margin-left:15px;
+}
+select option {
+	color:var(--schrift-10);
+	background-color:var(--flaeche-02);
+	border:0px solid var(--schrift-03);
+}
+/* generaly settings for all input */
+input,textarea {
+
+}
+/* generaly settings for all checkbox input */
+input[type=checkbox] {
+	cursor:pointer;
+	background-color:var(--schrift-02);
+	background:var(--schrift-06);
+	width:20px;
+	height:20px;
+	color:var(--schrift-03);
+
+}
+
+table.config tbody tr td input[type="checkbox"], td.invisible input[type="checkbox"], input#chb {
+    width: 20px;
+}
+
+/* generaly settings for all text input */
+
+/* ------------------------------------------------------------------------ eingabe felder , hintergrund und schrift farbe , pollinterval zeit , width = breite  -------------------- */
+
+input[type=text] {
+	color:var(--schrift-01);
+	background-color:var(--flaeche-02);
+	/* background-image:url(image?i=IC_STEEL); */
+	border:1px solid var(--schrift-01);
+	padding:2px;
+	width:300px;
+	height:35px;
+	margin-left:15px;
+	margin-right:15px;
+	font-size:15px
+}
+
+
+input.short[type=text] {
+	width:300px
+}
+input.medium[type=text] {
+	width:300px
+}
+input.longer[type=text] {
+	width:300px
+}
+
+/* ---------------------------------------------------------------------------- eingabe feld Searchterm , user readers cachex -------------------------------------------------------------------------- */
+.readers input[type=text],
+#addnewservice input[type=text],
+.users input[type=text],
+.cacheex input[type=text] {
+	color:var(--schrift-01);
+	background-color:var(--flaeche-02);
+	/* background-image:url(image?i=IC_STEEL); */
+	border:1px solid var(--schrift-01);
+	padding:2px;
+	width:300px;
+	height:35px;
+	margin-left:15px;
+	margin-right:15px;
+}
+/* all config input they are with units e.g. sec or min in config.html */
+input.withunit{
+	text-align:left;
+	background-color:var(--flaeche-02);
+}
+
+
+
+
+
+/* ######################################################################################## == Buttoms == ############################################################################################ */
+
+/* -------------------------------------------------------------------------------- fuer alle buttoms shutdown , restart , scripts , livelog , save ------------------- */
+
+input[type=button], input[type=submit] {
+	font:15px Arial, Tahoma, Helvetica;
+	-webkit-appearance:none;
+	background-color:var(--schrift-06);
+	/* background-image:url(image?i=IC_METAL); */
+	border:2px outset var(--schrift-01);
+	color:var(--schrift-01);
+	cursor:pointer;
+	text-align:center;
+	display:inline-block;
+	width:150px;
+	height:30px;
+	background-image: linear-gradient(to bottom, var(--schrift-06) 0%, var(--schrift-06) 100%);
+}
+/* -------------------------------------------------------------------------------- schrift für restart und shutdown buttoms --------------------- */
+
+input[type=submit] {
+	font:15px Arial, Tahoma, Helvetica;
+	border:3px outset var(--schrift-01);
+	font-weight:400;
+	text-decoration:none;
+	margin-top:10px;
+	margin-bottom:30px;
+	padding:2px 4px;
+	margin-left:5px;
+	border-radius:5px;
+	text-align:center;
+	width:155px;
+	height:30px;
+}
+
+/* generaly hover settings for all buttons/submits */
+
+/* ------------------------------------------------------------------------------- Buttoms Mouse select schrift hintergrund farbe ------------------------ */
+
+input[type=submit]:hover {
+	color:var(--schrift-01);
+	background-color:var(--schrift-02);
+	border:3px inset var(--schrift-01);
+	background-image: linear-gradient(to bottom, var(--schrift-03) 0%, var(--schrift-03) 100%);
+}
+
+
+input[type=button]:hover {
+	color:var(--schrift-01);
+	background-color:var(--schrift-03);
+	border:3px inset var(--schrift-01);
+	background-image: linear-gradient(to bottom, var(--schrift-03) 0%, var(--schrift-03) 100%);
+}
+
+
+
+input[type=submit]:active {
+	color:var(--schrift-01);
+	background-color:var(--schrift-06);
+	border:3px inset var(--schrift-01)
+}
+
+input[type=button]:active {
+	color:var(--schrift-01);
+	background-color:var(--schrift-02);
+	border:3px inset var(--schrift-01)
+}
+
+
+/* only for statusheadline button in status.html */
+
+
+
+
+
+
+/* -----------------------------------------------------------------------------  Buttoms in der status page , hide und show ---------------------------- */
+td.subheadline input[type=button] {
+	float:right;
+	margin-right:20px;
+	width:150px;
+	height:30px;
+	font-weight:normal;
+	font-size:20px;
+	padding:0px;
+	background-image: linear-gradient(to bottom, var(--schrift-06) 0%, var(--schrift-06) 100%);
+}
+/* only for save button lb/cccam control in config.html */
+.configcontrol input[type=submit] {
+	width:125px
+}
+/* only for button in readers.html/userconfig.html/services.html for addnew */
+.users input[type=submit], .readers input[type=submit], #addnewservice input[type=submit] {
+	margin-left:10px
+}
+/* only for diasabled button in file.html*/
+#filesubmit input[type=submit]:disabled {
+	display:none
+}
+/* -------------------------------      only save button in config.html/readerconfig.html/services.html */
+td.configcolsave {
+	text-align:left;
+
+}
+td.configcolsave input[type="submit"], input.withunit.short {
+    width: 150px;
+}
+
+otherdropdown {
+    margin-top:5px;
+	background-color:var(--flaeche-02);
+}
+/* settings for first option in select
+ * otherdropdown	- in script.html, menu.html
+ */
+otherdropdown option:first-child {
+    display:none;
+	background-color:var(--schrift-02);
+}
+
+/* ######################################################################################## == SCRIPT ==  ############################################################################################ */
+
+
+/* -------------------------------------------------------------------------------- in script , script output , text und feld groesse --------------------------------------------------------------------- */
+div.extract {
+	width:99%;
+	max-width:1500px;
+	margin:10px auto;
+	text-align:left;
+	color:var(--schrift-01);
+}
+/* -------------------------------------------------------------------------------- in script , script output fenster --------------------------------------------------------------------- */
+#livelog, div.extract pre {
+    padding: 10px;
+    border-radius: 5px;
+    text-shadow: 0px 0px 0px var(--log-schwarz) !important;
+    background-color: var(--flaeche-15);
+    color: var(--schrift-01);
+    overflow: au;
+	}
+	
+ /*div.extract pre {
+	color:#ffffff;
+	background-color:#383838;
+
+	min-height:300px;
+	margin:10px 0;
+	padding:8px 10px;
+	font-family:"Courier New", monospace;
+	text-shadow: 0px 0px 0px #000000;
+	font-size:11px;
+	border:1px solid white;
+	border-radius:8px;
+	white-space:pre
+}
+*/
+
+/* **************************************************************************************** 13. IMAGE ************************************************************************************************** */
+
+/* generaly settings for images */
+img {
+	border:0 solid
+}
+/* for icons with following Action */
+
+#nav li ul.dropdown_nav  {
+	background-color:var(--schrift-02);
+
+}
+
+/* -------------------------------------------------   hintergrund in files , gbox files , other files , ausklapp buttoms -------------------------------------------------------------- */
+
+#nav li ul.dropdown_nav {
+    display: none;
+    white-space: normal;
+    position: absolute;
+    text-align: left;
+    top: 16px;
+    right: 0;
+    width: auto;
+    background-color: var(--flaeche-16);
+
+}
+
+#nav li ul.dropdown_nav li a {
+    color: var(--schrift-01);
+    padding: -13px 5px;
+    display: block;
+    margin: 0;
+}
+
+/* ######################################################################################## == ICONS == ############################################################################################ */
+
+/* -------------------------------------------------------------------------- icons On/off Action in readers icons in status ----------------------------------------------------------------- */
+img.icon {
+	border-radius:4px;
+	width:22px;
+	height:22px;
+	max-height:22px;
+}
+/* statususericon	- in STATUS item
+ * protoicon		- in STATUS, READERS item
+ * usericon			- in USERS item
+ * readericon		- in READERS item
+ */
+
+ /* ----------------------------------------------------------------------------- Sender Picons , Protocol Picons ---------------------------------------------------------------- */
+img.readericon, img.usericon,
+img.statususericon {
+	height:auto;
+	min-height:15px;
+	max-height:30px;
+	max-width:100px;
+	max-width:200px;
+	border-radius:4px;
+
+}
+img.protoicon {
+	height:22px;
+
+}
+/* ECM Restarticon */
+.statusecminfo img {
+	margin:-4px 0 -4px 10px;
+	vertical-align:middle;
+
+}
+
+/* ----------------------------------------------------------------------- in reader , edit show write statistic , in status alle icons ----------------------------------------------------------------------------- */
+
+
+
+
+
+a:hover img.icon {
+	background-color:var(--schrift-03);
+	border:2px outset var(--schrift-01);
+	padding: 2px 4px;
+	background-image: linear-gradient(to bottom, var(--schrift-03) 0%, var(--schrift-03) 100%);
+}
+
+a img.icon {
+	background-color:var(--schrift-06);
+	border:2px outset var(--schrift-01);
+	padding: 2px 4px;
+	background-image: linear-gradient(to bottom, var(--schrift-06) 0%, var(--schrift-06) 100%);
+}
+
+/* On/Off button for readers and users in readers.html and userconfig.html*/
+td.readercol0 a img.icon,
+td.usercol0 a img.icon {
+	background-color:var(--flaeche-17);
+	border:2px outset var(--schrift-01);
+	padding: 2px 4px;
+	background-image: linear-gradient(to bottom, var(--flaeche-17) 0%, var(--flaeche-18) 100%);
+}
+td.readercol0 a:hover img.icon,
+td.usercol0 a:hover img.icon {
+	background-color:var(--schrift-06);
+	border:2px outset var(--schrift-01);
+	padding: 2px 4px;
+	background-image: linear-gradient(to bottom, var(--schrift-06) 0%, var(--schrift-06) 100%);
+}
+
+
+
+
+/* ---------------------------------------------------------------  farbe icon reader user enabled  an aus mit mouse select ----------------------- */
+
+
+tr.enabledreader td a:hover img.icon,
+tr.enabled td a:hover img.icon {
+	background:var(--schrift-06);
+
+
+
+	border:2px outset var(--schrift-01);
+	padding: 2px 4px;
+	background-image: linear-gradient(to bottom, var(--schrift-06) 0%, var(--schrift-06) 100%);
+}
+
+tr.enabledreader td img.icon,
+tr.enabled td img.icon {
+
+	background:var(--flaeche-17);
+	border:2px outset var(--schrift-01);
+	padding: 2px 4px;
+}
+
+/* ----------------------------------------------------------------- farbe icon reader user disabled  rechts disabled an aus ------------------ */
+
+tr.disabled td:first-child img.icon,
+tr.disableduser td:first-child img.icon,
+tr.disabledreader td:first-child img.icon,
+#servicesedit td:last-child img.icon,
+table.statsbalance td:last-child img.icon,
+th.right a:last-child img.icon {
+	background-color:var(--schrift-02);
+	border:2px outset var(--schrift-01);
+	padding: 2px 4px;
+	background-image: linear-gradient(to bottom, var(--schrift-02) 0%, var(--schrift-02) 100%);
+}
+/* ---------------------------------------------------------------  farbe icon reader user disabled  an aus mit mouse select ----------------------- */
+
+tr.disabled td:first-child a:hover img.icon,
+tr.disableduser td:first-child a:hover img.icon,
+tr.disabledreader td:first-child a:hover img.icon,
+#servicesedit td:last-child a:hover img.icon,
+table.statsbalance td:last-child a:hover img.icon,
+th.right a:last-child:hover img.icon {
+	background-color:var(--schrift-06);
+	border:2px outset var(--schrift-01);
+	padding: 2px 4px;
+	background-image: linear-gradient(to bottom, var(--schrift-06) 0%, var(--schrift-06) 100%);
+}
+/* ---------------------------------------------------------------  farbe icon reader , user  delet papierkorb rechts disabled an aus mit mouse select ----------------------- */
+a.deletereader img.icon,
+a.deleteuser img.icon,
+table.statsbalance td:last-child img.icon,
+th.right a:last-child img.icon  {
+	background-color:var(--schrift-06);
+	border:2px outset var(--schrift-01);
+	padding: 2px 4px;
+	background-image: linear-gradient(to bottom, var(--schrift-06) 0%, var(--schrift-06) 100%);
+}
+
+a.deletereader:hover img.icon,
+a.deleteuser:hover img.icon,
+table.statsbalance td:last-child a:hover img.icon,
+th.right a:last-child:hover img.icon {
+	background-color:var(--schrift-02);
+	border:2px outset var(--schrift-01);
+	padding: 2px 4px;
+	background-image: linear-gradient(to bottom, var(--schrift-02) 0%, var(--schrift-02) 100%);
+}
+/* -------------------------------------------------------------------------------- Oscam Logo oben links aus datei IC_LOGO.tpl ------------------------------------- */
+
+
+
+td#out.centered img,
+td#in.centered img {
+	margin:0 10px -2px
+}
+
+
+
+
+/* ############################################################### == Oscam Logo beispiel der befehle ######################################################################### */
+
+svg#OSCam.OSCam_logo {
+	max-height:44px;
+	background:var(--schrift-05);
+	border-radius:4px;
+	border:1px solid var(--schrift-01);
+	-webkit-transform: rotate(0deg);
+	-moz-transform: rotate(0deg);
+	 left: 10px;
+	 top: 10px;
+	 z-index:2050;
+	 position:absolute;
+}
+
+svg#OSCam.OSCam_logo:hover {
+    max-height:44px;
+	background:var(--schrift-03);
+	border-radius:4px;
+	border:1px solid var(--schrift-01);
+	-webkit-transform: rotate(0deg);
+	-moz-transform: rotate(0deg);
+	left: 10px;
+	 top: 10px;
+	 z-index:2050;
+}
+
+svg.OSCam_logo {
+    fill: var(--schrift-01);
+
+}
+
+div.logo svg.OSCam_logo {
+    fill: var(--schrift-11);
+
+}
+
+/* ************************************************************************************ 17. POLLING ******************************************************************************************************************* */
+
+/* ------------------------------------------------------------------------------- Pollintervall fenster , zahl --------------------------------------------------------------------------------------------------------- */
+input.pintervall {
+	font-size:20px;
+	font-weight:400;
+	width:60px;
+	height:38px;
+	color:var(--schrift-03);
+
+	background-color:var(--flaeche-02);
+	background-image:none;
+	border:none;
+	border-radius:4px;
+	text-align:center;
+	margin:5px;
+	padding:0px;
+	border:1px solid var(--schrift-01);
+}
+/* ---------------------------------------------------------------------- hintergrund farbe blinken , zahl ------------------------------------------------- */
+#picolor {
+	background-color:var(--schrift-02);
+}
+
+
+/* -------------------------------------------------------------------------- icons +/- ---------------------------------------------------------------------- */
+#inc,#dec {
+	padding:0 3px;
+	margin:-3px 3px;
+	border:none;
+	background-color:var(--schrift-03);
+	color:var(--schrift-01);
+	cursor:pointer;
+	border-radius:4px;
+	font-size:14px;
+	font-weight:700;
+	width:22px;
+	height:22px;
+}
+#inc:hover,#dec:hover {
+	background-color:var(--schrift-06);
+}
+#nav li.pollselect {
+	display:inline;
+	position:absolute;
+	right:10px;
+	top:6px;
+	z-index:5;
+}
+
+#inc[disabled], #dec[disabled] {
+    color: var(--flaeche-16);
+    cursor: inherit;
+    background-color: var(--schrift-03);
+}
+
+/* ********************************************************************************** 18. ECM BAR HISTORY *************************************************************************************************************** */
+
+/* --------------------------------------------------------------------------------- im Staus auf LB Value/Reader , kommt Fenster --------------------------------------------------------------------------------------- */
+
+#chart {
+	position:absolute;
+	width:150px;
+	height:90px;
+	padding:3px;
+	z-index:1000;
+	background-color:var(--flaeche-01);
+	border:3px solid var(--rahmen-01);
+	color:var(--schrift-01);
+	background: linear-gradient(to bottom,var(--flaeche-01) 0%,var(--flaeche-01) 34%,var(--flaeche-01) 100%);
+}
+
+
+#charthead {
+	background:var(--flaeche-01);
+	color:var(--schrift-01);
+	width:100%;
+	height:5px;
+	background: linear-gradient(to bottom,var(--flaeche-01) 0%,var(--flaeche-01) 34%,var(--flaeche-01) 100%);
+}
+#graph {
+	width:98%;
+	bottom:0;
+	position:absolute
+}
+.disabledtable {
+    opacity:0.5
+}
+/* Statuspage Functions: Generate a Bar for Barchart */
+div.bar {
+	width:5px;
+	margin:2px;
+	display:inline-block;
+	position:relative;
+	background-color:var(--flaeche-19);
+	vertical-align:baseline
+}
+
+}
+:root { --dvbapi-icon: url("data:image/png;base64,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"); }
+
+/* speedy005 — Dark Matter WebIF */
+:root {
+    color-scheme: dark;
+    --edge: inset 0 1px 0 var(--schatten-01), inset 0 -2px 0 var(--schatten-02);
+    --depth: 0 3px 0 var(--schatten-03), 0 9px 22px var(--schatten-04);
+    --font: system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: ui-monospace, "Cascadia Code", "Liberation Mono", monospace;
+}
+
+html { min-block-size: 100%; background: var(--base); }
+body {
+    min-block-size: 100vh;
+    color: var(--text);
+    font: 400 clamp(.875rem, .79rem + .19vw, 1.075rem)/1.52 var(--font);
+    background-color: var(--base);
+    background-image:
+        radial-gradient(ellipse at 12% 0, var(--flaeche-20), var(--transparent) 47%),
+        radial-gradient(ellipse at 100% 9%, var(--flaeche-21), var(--transparent) 40%),
+        linear-gradient(90deg, var(--flaeche-22) 1px, var(--transparent) 1px),
+        linear-gradient(var(--flaeche-22) 1px, var(--transparent) 1px),
+        linear-gradient(155deg, var(--flaeche-23), var(--base) 56%, var(--flaeche-24));
+    background-size: auto, auto, 40px 40px, 40px 40px, auto;
+}
+::selection { background: var(--flaeche-25); color: var(--schrift-01); }
+a:any-link { color: var(--ice); font-size: inherit; text-underline-offset: .18em; }
+a:hover { color: var(--schrift-12); }
+:where(a, button, input, select, textarea, summary):focus-visible {
+    outline: 2px solid var(--ice);
+    outline-offset: 3px;
+}
+h1, h2, h3, h4 {
+    position: static;
+    background: var(--transparent);
+    color: var(--text);
+    font-family: var(--font);
+    font-weight: 750;
+    margin: .85em 0 .45em;
+    text-shadow: 0 2px 0 var(--textschatten-01), 0 0 20px var(--textschatten-02);
+}
+h1 { font-size: clamp(1.45rem, 1rem + 1vw, 2.45rem); }
+h2 { font-size: clamp(1.15rem, 1rem + .48vw, 1.75rem); line-height: 1.28; }
+h3, h4 { font-size: 1.12em; }
+p.text-large-red { margin: 3rem auto; color: var(--warm); font-size: clamp(1.15rem, 1rem + 1vw, 2rem); }
+
+#main, #subnav, div#subnav {
+    box-sizing: border-box;
+    height: auto;
+    min-height: 0;
+    padding: .62rem clamp(.5rem, 1.5vw, 2rem);
+    color: var(--muted);
+    border: 0;
+    border-bottom: 1px solid var(--rahmen-02);
+    background:
+        linear-gradient(90deg, var(--flaeche-26), var(--transparent) 30%, var(--transparent) 70%, var(--flaeche-27)),
+        repeating-linear-gradient(123deg, var(--flaeche-28) 0 1px, var(--transparent) 1px 14px),
+        linear-gradient(170deg, var(--flaeche-29), var(--flaeche-30) 53%, var(--flaeche-31));
+    box-shadow: inset 0 1px var(--schatten-05), 0 4px 0 var(--schatten-06), 0 10px 24px var(--schatten-04);
+}
+/* Vollbreiter Banner im normalen Layout, direkt unter den Hauptmenüeinträgen. */
+#main {
+    --hauptmenue-rand: clamp(.5rem, 1.5vw, 2rem);
+    padding-inline: var(--hauptmenue-rand);
+}
+#main::after {
+    content: "";
+    display: var(--banner-sichtbarkeit);
+    clear: both;
+    box-sizing: border-box;
+    block-size: var(--banner-hoehe);
+    margin-block: .62rem -.62rem;
+    margin-inline: calc(-1 * var(--hauptmenue-rand));
+    pointer-events: none;
+    background: var(--banner-grund) var(--banner-bild) center / 100% 100% no-repeat;
+    box-shadow: inset 0 1px var(--banner-cyan), inset 0 -1px var(--banner-orange);
+}
+@media (max-width: 720px) {
+    #main::after { block-size: min(var(--banner-hoehe), 10vw); }
+}
+@media (forced-colors: active) {
+    #main::after { forced-color-adjust: none; }
+}
+
+#subnav, div#subnav {
+    margin: 0 0 .8rem;
+    background: linear-gradient(180deg, var(--flaeche-32), var(--flaeche-33));
+    border-bottom-color: var(--rahmen-03);
+}
+#mainmenu, #nav, ul#nav.configmenu {
+    height: auto;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    color: var(--muted);
+    background: var(--transparent);
+}
+#mainmenu li, #nav li {
+    position: relative;
+    margin: 0 .17rem;
+    padding: 0;
+    background: var(--transparent);
+    font: 650 .85em/1.3 var(--font);
+}
+#mainmenu a, #nav a,
+#nav li.configmenu_selected > a:is(:visited, :link, :active, :hover) {
+    display: inline-block;
+    margin: .17rem 0;
+    padding: .55em .76em;
+    color: var(--ice);
+    background: linear-gradient(180deg, var(--flaeche-34), var(--flaeche-35) 58%, var(--flaeche-36));
+    border: 1px solid var(--rahmen-04);
+    border-radius: .45rem;
+    box-shadow: var(--edge), 0 2px 0 var(--schatten-07), 0 3px 12px var(--schatten-08);
+    font: inherit;
+    text-decoration: none;
+    text-shadow: 0 1px 1px var(--log-schwarz);
+}
+#mainmenu :is(.menu_selected, .configmenu_selected) > a,
+#nav li.configmenu_selected > a:is(:visited, :link, :active, :hover) {
+    color: var(--schrift-13);
+    border-color: var(--rahmen-05);
+    background: linear-gradient(180deg, var(--flaeche-37), var(--flaeche-38) 65%, var(--flaeche-39));
+    box-shadow: var(--edge), 0 2px var(--schatten-09), 0 0 15px var(--schatten-10);
+}
+#mainmenu a:hover, #nav li.configmenu > a:hover {
+    color: var(--schrift-01);
+    border-color: var(--ice);
+    background: linear-gradient(180deg, var(--flaeche-40), var(--flaeche-41));
+    box-shadow: var(--edge), 0 0 14px var(--schatten-11);
+}
+#content { padding-inline: clamp(.45rem, 1.6vw, 2.25rem); }
+div.footer, #footer, footer {
+    box-sizing: border-box;
+    width: 100%;
+    color: var(--muted);
+    background: linear-gradient(180deg, var(--flaeche-42), var(--flaeche-43));
+    border: 0;
+    border-top: 1px solid var(--rahmen-06);
+    box-shadow: inset 0 1px var(--schatten-12), 0 -4px 20px var(--schatten-13);
+}
+div.footer ul { background: var(--transparent); }
+div.footer li { color: var(--muted); }
+div.footer .top_link { color: var(--ice); }
+li.styleauthor::after { content: " speedy005 | Dark Matter WebIF"; }
+
+table {
+    margin-inline: auto;
+    color: var(--text);
+    background: linear-gradient(145deg, var(--flaeche-44), var(--flaeche-45) 62%, var(--flaeche-46));
+    border-color: var(--border);
+    border-radius: .48rem;
+}
+table:is(.status,.infotable,.config,.configreader,.configuser,.readers,.users,.stats,.cacheex,.failban,.writeemm,.emmrunning,.configservices,.statsbalance) {
+    box-shadow: var(--edge), var(--depth);
+}
+:is(th,td) { border-color: var(--border); }
+th, th.sortable, .visible tbody tr th, td.subheadline, td.subheadline input {
+    color: var(--ice);
+    background: linear-gradient(180deg, var(--flaeche-47), var(--flaeche-48) 56%, var(--flaeche-49));
+    text-shadow: 0 1px 1px var(--log-schwarz);
+    border-color: var(--rahmen-07);
+}
+td.subheadline p { color: var(--warm); }
+:where(table) td { color: var(--text); }
+table:is(.status,.infotable,.config,.configreader,.configuser,.readers,.users,.stats,.cacheex,.failban,.writeemm,.emmrunning,.configservices,.statsbalance) tr > td:not(.subheadline) {
+    background-color: var(--flaeche-50);
+    color: var(--text);
+    box-shadow: inset 0 1px var(--schatten-14);
+}
+table:is(.status,.infotable,.config,.configreader,.configuser,.readers,.users,.stats,.cacheex,.failban,.writeemm,.emmrunning,.configservices,.statsbalance) tr:nth-child(even) > td:not(.subheadline) {
+    background-color: var(--flaeche-51);
+}
+table:is(.status,.readers,.users,.stats,.cacheex,.failban,.config) tbody tr:hover > td:not(.subheadline) {
+    color: var(--schrift-14);
+    background-color: var(--flaeche-52);
+}
+table :is(tr.c,tr.online,tr.e_valid) > td:first-child {
+    box-shadow: inset 3px 0 var(--schatten-15), inset 7px 0 8px var(--schatten-16);
+}
+table :is(tr.p,tr.r,tr.connected) > td:first-child {
+    box-shadow: inset 3px 0 var(--schatten-17), inset 7px 0 8px var(--schatten-18);
+}
+table :is(tr.a,tr.disabled,tr.expired,tr.e_expired) > td:first-child {
+    box-shadow: inset 3px 0 var(--schatten-19), inset 7px 0 8px var(--schatten-20);
+}
+table :is(tr.expired,tr.disabled,tr.e_expired) > td:not(.subheadline) { color: var(--schrift-15); }
+table tr.offline > td:not(.subheadline) { color: var(--muted); }
+:where(table.status,table.readers,table.users,table.stats,table.cacheex,table.failban,table.config) tr:nth-child(even) > td {
+    background-color: var(--flaeche-53);
+}
+:where(table.status,table.readers,table.users,table.stats,table.cacheex,table.failban) tbody tr:hover > td {
+    color: var(--schrift-14);
+    background-color: var(--flaeche-54);
+}
+table.status { margin-block-start: 1.15rem; }
+table:is(.config,.configreader,.configuser,.configservices) { width: min(100%, 88rem); }
+table tr.idlesec_alert-color > td:not(.subheadline) {
+    background: var(--flaeche-55);
+    color: var(--schrift-16);
+}
+tr:hover td a, tr:hover td a:hover,
+td.statuscol4 a, td.statuscol9 a, td.statuscol13 a { color: var(--ice); }
+td.statuscol9 { white-space: nowrap; }
+tr.c > td.statuscol9:has(> a.tooltip[href="#"] > span > br) { position: relative; }
+tr.c > td.statuscol9 > a.tooltip[href="#"]:has(> span > br) {
+    display: inline-block;
+    font-size: 0;
+    line-height: 0;
+    vertical-align: middle;
+}
+tr.c > td.statuscol9 > a.tooltip[href="#"]:has(> span > br) > span {
+    font-size: .9rem;
+    line-height: 1.5;
+}
+tr.c > td.statuscol9 > a.tooltip[href="#"]:has(> span > br)::before {
+    content: "";
+    display: inline-block;
+    inline-size: var(--dvbapi-icon-breite);
+    block-size: auto;
+    aspect-ratio: 5 / 3;
+    vertical-align: middle;
+    background: var(--dvbapi-icon) center / contain no-repeat;
+    filter: drop-shadow(0 0 .23em var(--leuchten-01));
+    pointer-events: none;
+}
+a.tooltip > span, a.tooltip1 > span {
+    display: none;
+    z-index: 1200;
+    max-inline-size: min(22rem, 75vw);
+    padding: .5rem .7rem;
+    color: var(--text);
+    background: linear-gradient(158deg, var(--flaeche-56), var(--flaeche-57));
+    border: 1px solid var(--rahmen-08);
+    border-radius: .42rem;
+    box-shadow: var(--edge), var(--depth);
+    white-space: normal;
+    overflow-wrap: anywhere;
+    line-height: 1.5;
+}
+:is(a.tooltip,a.tooltip1):is(:hover,:focus) > span { display: block; position: absolute; }
+td.statuscol9 > a.tooltip > span {
+    inset: calc(100% + .35rem) auto auto 0;
+    min-inline-size: min(12rem, 65vw);
+}
+img:is(.readericon,.usericon,.statususericon,.protoicon) {
+    object-fit: contain;
+    max-inline-size: min(9rem, 28vw);
+    filter: drop-shadow(0 1px 2px var(--schatten-04));
+    vertical-align: middle;
+}
+
+button, select, textarea,
+input:is([type=text],[type=password],[type=number],[type=search],[type=email],[type=url],[type=file],[type=button],[type=submit],[type=reset]) {
+    box-sizing: border-box;
+    font-family: var(--font);
+    max-inline-size: 100%;
+    color: var(--text);
+    background: linear-gradient(180deg, var(--flaeche-58), var(--flaeche-59));
+    border: 1px solid var(--rahmen-09);
+    border-radius: .38rem;
+    box-shadow: var(--edge);
+}
+input:is([type=text],[type=password],[type=number],[type=search],[type=email],[type=url]), select, textarea {
+    font-size: .94em;
+    padding: .35em .52em;
+}
+option { color: var(--text); background: var(--panel-deep); }
+input:is([type=checkbox],[type=radio]), progress { accent-color: var(--cyan); }
+input::placeholder, textarea::placeholder { color: var(--muted); opacity: 1; }
+input:is([type=button],[type=submit],[type=reset]), button, #savelog {
+    color: var(--ice);
+    background: linear-gradient(180deg, var(--flaeche-60), var(--flaeche-61));
+    box-shadow: var(--edge), 0 2px 0 var(--schatten-21);
+    font-weight: 700;
+    padding: .36em .74em;
+    text-shadow: 0 1px 1px var(--log-schwarz);
+}
+input:is([type=button],[type=submit],[type=reset]):hover, button:hover, #savelog:hover {
+    color: var(--schrift-01);
+    border-color: var(--ice);
+    background: linear-gradient(180deg, var(--flaeche-62), var(--flaeche-63));
+}
+:where(input,textarea,select,button):disabled { opacity: .63; cursor: not-allowed; }
+textarea, pre, code, :is(#loghist,#logcontent,#logdata,#filecontent) { font-family: var(--mono); }
+textarea { min-inline-size: 0; resize: vertical; }
+:where(div.log, div#livelog, div#loghistory_div.log, textarea.editor, div.sidlist) {
+    box-sizing: border-box;
+    background: linear-gradient(155deg, var(--flaeche-64), var(--flaeche-65));
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: .45rem;
+    box-shadow: var(--edge);
+    margin-inline: auto;
+    max-inline-size: 100%;
+}
+/* Schwarze Log-Flächen. Manuell konfigurierte Zeilenmarkierungen bleiben wirksam. */
+:is(#livelog, #livelogdata, #loghistory_div) {
+    background: var(--log-schwarz);
+    color: var(--log-schrift);
+    box-shadow: none;
+}
+pre { max-inline-size: 100%; overflow: auto; }
+#filename, #filesubmit { color: var(--ice); font-size: 1rem; margin: .85rem 0; }
+#scriptselect { height: auto; }
+div.message, div.warning {
+    margin: 1rem auto;
+    padding: .7rem 1rem;
+    max-inline-size: 80rem;
+    border: 1px solid var(--rahmen-10);
+    border-radius: .4rem;
+    color: var(--warm);
+    background: linear-gradient(145deg, var(--flaeche-66), var(--flaeche-67));
+    box-shadow: var(--edge);
+    font-size: inherit;
+}
+div.debugmenu, div.logmenu, div.logsizemenu {
+    color: var(--muted);
+    font-size: .9em;
+    line-height: 1.45;
+}
+a:is(.debugs,.debugl,.debugls):any-link { font-size: inherit; color: var(--ice); }
+a:is(.debugs,.debugl,.debugls):hover { color: var(--schrift-17); background: var(--warm); }
+
+@media (max-width: 720px) {
+    #main { --hauptmenue-rand: .5rem; }
+    #subnav, div#subnav { padding-inline: .5rem; }
+    #mainmenu a, #nav a { padding: .43em .56em; }
+    #mainmenu li, #nav li { margin-inline: .08rem; }
+    td, th { font-size: .88em; }
+    td.statuscol9 > a.tooltip > span { inset-inline: auto 0; }
+    input, select { margin-block: .12rem; }
+}
+@media (min-width: 2200px) {
+    #mainmenu a, #nav a { padding-inline: .9em; }
+    table { border-radius: .65rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    #mainmenu a, #nav a, button, input { transition: none; }
+}
+@media (forced-colors: active) {
+    tr.c > td.statuscol9 > a.tooltip[href="#"]:has(> span > br)::before { forced-color-adjust: none; }
+}
+@media print {
+    html, body, table, th, td { color: var(--schrift-11); background: var(--schrift-01); text-shadow: none; box-shadow: none; }
+    a:any-link, th { color: var(--schrift-11); }
+}
+
+/* Eingebettetes Cyberpunk-Bannerbild, keine externe Datei erforderlich. */
+:root { --banner-bild: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxODI0IiBoZWlnaHQ9IjI0MCIgdmlld0JveD0iMCAwIDE4MjQgMjQwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIj48c3RvcCBzdG9wLWNvbG9yPSIjMGYwYTFmIi8+PHN0b3Agb2Zmc2V0PSIuNSIgc3RvcC1jb2xvcj0iIzA1MDcwYyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzIyMGQyNiIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJtZXRhbCIgeDI9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmZmZmIi8+PHN0b3Agb2Zmc2V0PSIuMzUiIHN0b3AtY29sb3I9IiM4NzYzZjIiLz48c3RvcCBvZmZzZXQ9Ii41MiIgc3RvcC1jb2xvcj0iIzIwMjMyZSIvPjxzdG9wIG9mZnNldD0iLjc4IiBzdG9wLWNvbG9yPSIjZDg1YWYyIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTExODI3Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjE4MjQiIGhlaWdodD0iMjQwIiBmaWxsPSJ1cmwoI2JnKSIvPjxwYXRoIGQ9Ik00NjQgOTRoMTE2bDIwIDIwaDYwIiBmaWxsPSJub25lIiBzdHJva2U9IiNkODVhZjIiIG9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTI1OCA0OWgzMWwyMCAyMGg2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODc2M2YyIiBvcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xNzQgMzVoODNsMjAgMjBoNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q4NWFmMiIgb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMTY2MSAxMjloNzNsMjAgMjBoNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg3NjNmMiIgb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNODIwIDE2NGgyN2wyMCAyMGg2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDg1YWYyIiBvcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik05NDAgMTI0aDEzNmwyMCAyMGg2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODc2M2YyIiBvcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik03OTkgMTI2aDY5bDIwIDIwaDYwIiBmaWxsPSJub25lIiBzdHJva2U9IiNkODVhZjIiIG9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTE3MDAgMTAzaDQybDIwIDIwaDYwIiBmaWxsPSJub25lIiBzdHJva2U9IiM4NzYzZjIiIG9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTk5MyA1OWgyNWwyMCAyMGg2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDg1YWYyIiBvcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xNDM1IDY4aDEyNGwyMCAyMGg2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODc2M2YyIiBvcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik05NzEgMjMwaDExN2wyMCAyMGg2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDg1YWYyIiBvcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xNDg2IDI5aDg2bDIwIDIwaDYwIiBmaWxsPSJub25lIiBzdHJva2U9IiM4NzYzZjIiIG9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTE5OCAyMDhoMzZsMjAgMjBoNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q4NWFmMiIgb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNzkxIDE1OGgxMTZsMjAgMjBoNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg3NjNmMiIgb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMjIwIDE2OWgzNGwyMCAyMGg2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDg1YWYyIiBvcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik02OTMgNjBoNDJsMjAgMjBoNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg3NjNmMiIgb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMTAxOSAyMzFoNzNsMjAgMjBoNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q4NWFmMiIgb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMTE5MCAyMDZoNTZsMjAgMjBoNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg3NjNmMiIgb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMTI0MiAxNmgyOWwyMCAyMGg2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDg1YWYyIiBvcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xMDAwIDE3OWg2OWwyMCAyMGg2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODc2M2YyIiBvcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0zMDMgMjIwaDEzNmwyMCAyMGg2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDg1YWYyIiBvcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xNDkyIDE0OWgxMzNsMjAgMjBoNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg3NjNmMiIgb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTg1IDE0MmgxMTFsMjAgMjBoNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q4NWFmMiIgb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMTc1MSAyMjRoMTI5bDIwIDIwaDYwIiBmaWxsPSJub25lIiBzdHJva2U9IiM4NzYzZjIiIG9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTI3NiA0MGg0NGwyMCAyMGg2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDg1YWYyIiBvcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xMDg5IDE3NmgxMDBsMjAgMjBoNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg3NjNmMiIgb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMTQzNyA5MWgxNDZsMjAgMjBoNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q4NWFmMiIgb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMTAzMSAxNTloNzBsMjAgMjBoNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg3NjNmMiIgb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNjMyIDM4aDExMWwyMCAyMGg2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDg1YWYyIiBvcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xMDgyIDcyaDM4bDIwIDIwaDYwIiBmaWxsPSJub25lIiBzdHJva2U9IiM4NzYzZjIiIG9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTE2NTUgMjMxaDE0OWwyMCAyMGg2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDg1YWYyIiBvcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xNDM2IDEzOWg3NmwyMCAyMGg2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODc2M2YyIiBvcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik03MDQgNjJoMjNsMjAgMjBoNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q4NWFmMiIgb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNjA1IDg3aDc2bDIwIDIwaDYwIiBmaWxsPSJub25lIiBzdHJva2U9IiM4NzYzZjIiIG9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTU0NiA4aDEyOGwyMCAyMGg2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDg1YWYyIiBvcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01MjEgOTZoOTZsMjAgMjBoNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg3NjNmMiIgb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMTcwOCAxODBoMTI2bDIwIDIwaDYwIiBmaWxsPSJub25lIiBzdHJva2U9IiNkODVhZjIiIG9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTM1OCAxNjhoMTIxbDIwIDIwaDYwIiBmaWxsPSJub25lIiBzdHJva2U9IiM4NzYzZjIiIG9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTIzOCA0MmgyNmwyMCAyMGg2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDg1YWYyIiBvcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik00MTMgMTk2aDYxbDIwIDIwaDYwIiBmaWxsPSJub25lIiBzdHJva2U9IiM4NzYzZjIiIG9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTAgMTBINTQwTDU5MCAzMkgxMjM0TDEyODQgMTBIMTgyNCBNMCAyMzBINTQwTDU5MCAyMDhIMTIzNEwxMjg0IDIzMEgxODI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM4NzYzZjIiIHN0cm9rZS13aWR0aD0iMyIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI3MCAxMjApIj48ZWxsaXBzZSByeD0iMzUiIHJ5PSIxMS4yMDAwMDAwMDAwMDAwMDEiIHRyYW5zZm9ybT0icm90YXRlKDE1OCkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg3NjNmMiIgc3Ryb2tlLXdpZHRoPSI0IiBvcGFjaXR5PSIuOCIvPjxlbGxpcHNlIHJ4PSI0OCIgcnk9IjE1LjM2IiB0cmFuc2Zvcm09InJvdGF0ZSgxODQpIiBmaWxsPSJub25lIiBzdHJva2U9IiNkODVhZjIiIHN0cm9rZS13aWR0aD0iNCIgb3BhY2l0eT0iLjgiLz48ZWxsaXBzZSByeD0iNjEiIHJ5PSIxOS41MiIgdHJhbnNmb3JtPSJyb3RhdGUoMjEwKSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODc2M2YyIiBzdHJva2Utd2lkdGg9IjQiIG9wYWNpdHk9Ii44Ii8+PGVsbGlwc2Ugcng9Ijc0IiByeT0iMjMuNjgiIHRyYW5zZm9ybT0icm90YXRlKDIzNikiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q4NWFmMiIgc3Ryb2tlLXdpZHRoPSI0IiBvcGFjaXR5PSIuOCIvPjxlbGxpcHNlIHJ4PSI4NyIgcnk9IjI3Ljg0IiB0cmFuc2Zvcm09InJvdGF0ZSgyNjIpIiBmaWxsPSJub25lIiBzdHJva2U9IiM4NzYzZjIiIHN0cm9rZS13aWR0aD0iNCIgb3BhY2l0eT0iLjgiLz48ZWxsaXBzZSByeD0iMTAwIiByeT0iMzIuMCIgdHJhbnNmb3JtPSJyb3RhdGUoMjg4KSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDg1YWYyIiBzdHJva2Utd2lkdGg9IjQiIG9wYWNpdHk9Ii44Ii8+PGVsbGlwc2Ugcng9IjExMyIgcnk9IjM2LjE2MDAwMDAwMDAwMDAwNCIgdHJhbnNmb3JtPSJyb3RhdGUoMzE0KSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODc2M2YyIiBzdHJva2Utd2lkdGg9IjQiIG9wYWNpdHk9Ii44Ii8+PGVsbGlwc2Ugcng9IjEyNiIgcnk9IjQwLjMyIiB0cmFuc2Zvcm09InJvdGF0ZSgzNDApIiBmaWxsPSJub25lIiBzdHJva2U9IiNkODVhZjIiIHN0cm9rZS13aWR0aD0iNCIgb3BhY2l0eT0iLjgiLz48ZWxsaXBzZSByeD0iMTM5IiByeT0iNDQuNDgwMDAwMDAwMDAwMDA0IiB0cmFuc2Zvcm09InJvdGF0ZSgzNjYpIiBmaWxsPSJub25lIiBzdHJva2U9IiM4NzYzZjIiIHN0cm9rZS13aWR0aD0iNCIgb3BhY2l0eT0iLjgiLz48Y2lyY2xlIHI9IjM1IiBmaWxsPSIjMDMwMzA5IiBzdHJva2U9IiM4NzYzZjIiIHN0cm9rZS13aWR0aD0iNSIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTU0IDEyMCkgc2NhbGUoLTEgMSkiPjxlbGxpcHNlIHJ4PSIzNSIgcnk9IjExLjIwMDAwMDAwMDAwMDAwMSIgdHJhbnNmb3JtPSJyb3RhdGUoMTU4KSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODc2M2YyIiBzdHJva2Utd2lkdGg9IjQiIG9wYWNpdHk9Ii44Ii8+PGVsbGlwc2Ugcng9IjQ4IiByeT0iMTUuMzYiIHRyYW5zZm9ybT0icm90YXRlKDE4NCkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q4NWFmMiIgc3Ryb2tlLXdpZHRoPSI0IiBvcGFjaXR5PSIuOCIvPjxlbGxpcHNlIHJ4PSI2MSIgcnk9IjE5LjUyIiB0cmFuc2Zvcm09InJvdGF0ZSgyMTApIiBmaWxsPSJub25lIiBzdHJva2U9IiM4NzYzZjIiIHN0cm9rZS13aWR0aD0iNCIgb3BhY2l0eT0iLjgiLz48ZWxsaXBzZSByeD0iNzQiIHJ5PSIyMy42OCIgdHJhbnNmb3JtPSJyb3RhdGUoMjM2KSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDg1YWYyIiBzdHJva2Utd2lkdGg9IjQiIG9wYWNpdHk9Ii44Ii8+PGVsbGlwc2Ugcng9Ijg3IiByeT0iMjcuODQiIHRyYW5zZm9ybT0icm90YXRlKDI2MikiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg3NjNmMiIgc3Ryb2tlLXdpZHRoPSI0IiBvcGFjaXR5PSIuOCIvPjxlbGxpcHNlIHJ4PSIxMDAiIHJ5PSIzMi4wIiB0cmFuc2Zvcm09InJvdGF0ZSgyODgpIiBmaWxsPSJub25lIiBzdHJva2U9IiNkODVhZjIiIHN0cm9rZS13aWR0aD0iNCIgb3BhY2l0eT0iLjgiLz48ZWxsaXBzZSByeD0iMTEzIiByeT0iMzYuMTYwMDAwMDAwMDAwMDA0IiB0cmFuc2Zvcm09InJvdGF0ZSgzMTQpIiBmaWxsPSJub25lIiBzdHJva2U9IiM4NzYzZjIiIHN0cm9rZS13aWR0aD0iNCIgb3BhY2l0eT0iLjgiLz48ZWxsaXBzZSByeD0iMTI2IiByeT0iNDAuMzIiIHRyYW5zZm9ybT0icm90YXRlKDM0MCkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q4NWFmMiIgc3Ryb2tlLXdpZHRoPSI0IiBvcGFjaXR5PSIuOCIvPjxlbGxpcHNlIHJ4PSIxMzkiIHJ5PSI0NC40ODAwMDAwMDAwMDAwMDQiIHRyYW5zZm9ybT0icm90YXRlKDM2NikiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg3NjNmMiIgc3Ryb2tlLXdpZHRoPSI0IiBvcGFjaXR5PSIuOCIvPjxjaXJjbGUgcj0iMzUiIGZpbGw9IiMwMzAzMDkiIHN0cm9rZT0iIzg3NjNmMiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PC9nPjxwYXRoIGQ9Ik01NTAgMzVIMTI3NEwxMzIwIDgwVjE2MEwxMjc0IDIwNUg1NTBMNTA0IDE2MFY4MFoiIGZpbGw9IiMwODBiMTIiIHN0cm9rZT0iIzg3NjNmMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZm9udC1mYW1pbHk9IkRlamFWdSBTYW5zLHNhbnMtc2VyaWYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj48dGV4dCB4PSI5MTYiIHk9IjExNSIgZm9udC1zaXplPSI4NiIgZmlsbD0iIzAwMCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjgiPk9TQ2FtPC90ZXh0Pjx0ZXh0IHg9IjkxMiIgeT0iMTEwIiBmb250LXNpemU9Ijg2IiBmaWxsPSJ1cmwoI21ldGFsKSIgc3Ryb2tlPSIjODc2M2YyIiBzdHJva2Utd2lkdGg9IjEiPk9TQ2FtPC90ZXh0Pjx0ZXh0IHg9IjkxMiIgeT0iMTUzIiBmb250LXNpemU9IjMwIiBsZXR0ZXItc3BhY2luZz0iNiIgZmlsbD0iIzg3NjNmMiI+REFSSyBNQVRURVI8L3RleHQ+PHRleHQgeD0iOTEyIiB5PSIxODEiIGZvbnQtc2l6ZT0iMTciIGxldHRlci1zcGFjaW5nPSI0IiBmaWxsPSIjZTZlZGY3Ij5FWFRSRU1FIFdFQklGICAvICBzcGVlZHkwMDU8L3RleHQ+PC9nPjwvc3ZnPg=="); }
+
+/* speedy005 — Layout-Fix: vollständige Beschriftungen und flexible Feldhöhen */
+input:is([type=button],[type=submit],[type=reset]):not(#inc):not(#dec), button {
+    height: auto;
+    min-height: 2.5em;
+    max-height: none;
+    line-height: 1.35;
+    padding-block: .4em;
+    vertical-align: middle;
+    width: auto;
+    min-width: min(8em, 100%);
+}
+input:not([type]), input:is([type=text],[type=password],[type=number],[type=search],[type=email],[type=url]), select {
+    box-sizing: border-box;
+    height: auto;
+    min-height: 2.5em;
+    max-height: none;
+    line-height: 1.35;
+    padding-block: .4em;
+    vertical-align: middle;
+    max-inline-size: 100%;
+}
+#inc, #dec {
+    box-sizing: border-box;
+    padding: 0;
+    line-height: 1;
+    min-height: 22px;
+    vertical-align: middle;
+}
+#filesubmit { height: auto; }
+td.configcolsave, td.subheadline { height: auto; vertical-align: middle; }
+textarea { line-height: 1.45; min-height: 3em; }
+@media (max-width: 720px) {
+    input:is([type=text],[type=password],[type=number],[type=search],[type=email],[type=url]), select, textarea {
+        margin-inline: 0;
+    }
+}
+
+
+/* speedy005 — Global WebIF layout repair: normal flow, no clipped controls. */
+@media screen {
+ html, body { height: auto !important; max-height: none !important; min-height: 100%; overflow-y: auto !important; }
+ body { display: block !important; }
+ #content, #main, #subnav, #mainmenu, #nav, form, fieldset {
+   height: auto !important; max-height: none !important; overflow: visible !important;
+ }
+ #content { display: flow-root; padding-bottom: 1.5rem; }
+ table, tbody, tr, td, th { height: auto !important; max-height: none !important; }
+ td, th { vertical-align: middle; overflow: visible !important; }
+ table { position: static !important; inset: auto !important; }
+ div.footer, #footer, footer { position: static !important; inset: auto !important; clear: both; height: auto !important; max-height: none !important; overflow: visible !important; padding: .6rem .75rem; margin-top: 1rem; }
+ div.footer .top_link { position: static !important; }
+ #filesubmit, #filename, #addnewservice, #servicesedit, .configcontrol, td.configcolsave, td.subheadline { height: auto !important; max-height: none !important; overflow: visible !important; }
+ td.configcolsave, .configcontrol, #filesubmit { padding-block: .65rem; }
+ button, input:is([type=button],[type=submit],[type=reset]):not(#inc):not(#dec), input[type=file], select:not([multiple]), input:not([type]), input:is([type=text],[type=password],[type=number],[type=search],[type=email],[type=url]) {
+   box-sizing: border-box !important; height: auto !important; min-height: 2.6em !important; max-height: none !important; line-height: 1.4 !important; padding-block: .45em !important; vertical-align: middle; margin-block: .25rem !important;
+ }
+ button, input:is([type=button],[type=submit],[type=reset]):not(#inc):not(#dec) { width: auto !important; min-width: 0 !important; max-width: none !important; padding-inline: .85em !important; white-space: nowrap; }
+ td.subheadline input[type=button] { float: none; }
+ #inc, #dec { box-sizing: border-box; height: auto !important; min-height: 1.7em; line-height: 1.2; }
+ textarea { box-sizing: border-box; min-height: 3em; line-height: 1.45; }
+ #nav li.pollselect { position: relative; inset: auto; }
+ #mainmenu li, #nav li { vertical-align: middle; }
+}
+
+/* speedy005 — Sonderbedienelemente und schmale Fenster */
+@media screen {
+ #nav li.pollselect { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .3rem; position: relative; inset: auto; max-width: 100%; margin: .25rem .4rem; white-space: normal; }
+ input.pintervall, input#picolor { box-sizing: border-box !important; width: 4.5rem !important; min-width: 4.5rem !important; max-width: 4.5rem !important; height: 2.5rem !important; min-height: 2.5rem !important; padding: .2rem .3rem !important; margin: 0 !important; text-align: center; font-size: 1rem; line-height: 1.4 !important; }
+ #inc, #dec { box-sizing: border-box !important; width: 2.5rem !important; min-width: 2.5rem !important; max-width: 2.5rem !important; height: 2.5rem !important; min-height: 2.5rem !important; padding: 0 !important; margin: 0 !important; font-size: 1.15rem; line-height: 1.2 !important; text-align: center; vertical-align: middle; }
+ #nav li ul.dropdown_nav li a { padding: .45em .65em; }
+ #nav li ul.dropdown_nav { top: 100%; z-index: 1300; }
+ input[type=checkbox], input[type=radio] { flex-shrink: 0; vertical-align: middle; }
+ td.configcolsave input[type=submit], .configcontrol input[type=submit] { max-width: 100% !important; }
+ textarea { max-width: 100%; }
+ #mainmenu a, #nav a { overflow-wrap: anywhere; }
+}
+
+/* speedy005 — SERVICES: theme contrast for service list and editor. */
+@media screen {
+  :is(#servicesedit, table.services, table.configservices, table:has(#addnewservice)) tr > td:not(.subheadline) {
+    background: var(--flaeche-50) !important;
+    color: var(--text) !important;
+    border-color: var(--border);
+  }
+  :is(#servicesedit, table.services, table.configservices, table:has(#addnewservice)) tr:nth-child(even) > td:not(.subheadline) {
+    background: var(--flaeche-51) !important;
+  }
+  :is(#servicesedit, table.services, table.configservices, table:has(#addnewservice)) tr:hover > td:not(.subheadline) {
+    background: var(--flaeche-52) !important;
+    color: var(--text) !important;
+  }
+  :is(#servicesedit, table.services, table.configservices, table:has(#addnewservice)) td a:any-link { color: var(--ice) !important; }
+  :is(#servicesedit, table.services, table.configservices, table:has(#addnewservice)) td a:hover { color: var(--schrift-01) !important; }
+}
+
+/* speedy005 — SERVICES: readable SID details, independent of legacy colors. */
+@media screen {
+  div.sidlist {
+    color: var(--text) !important;
+    background: var(--panel-deep) !important;
+    border: 1px solid var(--border) !important;
+    text-shadow: none !important;
+    line-height: 1.5;
+    padding: .65rem;
+    overflow-wrap: anywhere;
+  }
+  div.sidlist :is(div, span, p, pre, code, b, strong, td, th, font) {
+    color: var(--text) !important;
+    text-shadow: none !important;
+  }
+  div.sidlist a:any-link { color: var(--ice) !important; }
+  div.sidlistclose a:any-link, div.sidlist div.sidlistclose a:any-link {
+    color: var(--schrift-01) !important;
+    background: var(--flaeche-04) !important;
+    text-shadow: none !important;
+  }
+}
+
+/* Responsive banner: preserve artwork proportions. */
+#main::after { background-size: contain; }
+@media (max-width:720px) { #main::after { block-size: min(var(--banner-hoehe), 14vw); } }
