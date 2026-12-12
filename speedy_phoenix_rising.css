@@ -2498,6 +2498,6 @@ textarea { line-height: 1.45; min-height: 3em; }
   }
 }
 
-/* Responsive banner: preserve artwork proportions. */
-#main::after { background-size: contain; }
+/* Responsive banner: fill the entire banner area. */
+#main::after { background-size: 100% 100%; }
 @media (max-width:720px) { #main::after { block-size: min(var(--banner-hoehe), 14vw); } }
