@@ -1,6 +1,6 @@
 # ⚡ Speedy OSCam WebIF 3D – Theme Collection
 
-**25 STYLES · ONE OSCAM · UNLIMITED PERSONALITY**
+**35 STYLES · ONE OSCAM · UNLIMITED PERSONALITY**
 
 ![Speedy Neon WebIF 3D – design preview](speedy-neon-preview.png)
 
@@ -18,13 +18,29 @@
 
 ---
 
+## 🎄 NEW – Christmas & Happy New Year 2027 Collection
+
+**10 FESTIVE DESIGNS · CHRISTMAS MAGIC · NEW YEAR 2027**
+
+![Speedy Christmas & Happy New Year 2027](christmas-happy-new-year.png)
+
+---
+
+## 🎄 NEW – Christmas & Happy New Year 2027 Collection
+
+**5 CHRISTMAS STYLES · 5 NEW YEAR STYLES · FESTIVE FULL-WIDTH BANNERS**
+
+![Speedy Christmas & Happy New Year 2027 Collection](christmas-happy-new-year.png)
+
+---
+
 ## 🇩🇪 Deutsch
 
 **Dein OSCam. Deine Farben. Dein Style.**
 
 Verwandle dein OSCam-WebIF in eine futuristische Kommandozentrale mit spektakulären Bannern, leuchtenden Neon-Akzenten, edlen Metallic-Oberflächen und beeindruckenden 3D-Effekten.
 
-### 🎨 25 Designs – 25 Persönlichkeiten
+### 🎨 35 Designs – 35 Persönlichkeiten
 
 #### ⚡ Original 3D Collection
 
@@ -61,11 +77,48 @@ Verwandle dein OSCam-WebIF in eine futuristische Kommandozentrale mit spektakul�
 | 🪐 Dark Matter | Schwarz, Violett, Weltraum | [CSS](speedy_dark_matter.css) |
 | 🦂 Scorpion X | Kupfer, Orange, Skorpion | [CSS](speedy_scorpion_x.css) |
 
+#### 🎄 Christmas & Happy New Year 2027 – NEW
+
+| Design | Motiv | CSS-Datei |
+|---|---|---|
+| 🎄 Christmas Classic | Winterdorf, Weihnachtsmann | [CSS](speedy_christmas_classic.css) |
+| 🎄 Christmas Snowman | Schneemann, Eisblau | [CSS](speedy_christmas_snowman.css) |
+| 🎄 Christmas Elegant | Christbaumkugeln, Gold | [CSS](speedy_christmas_elegant.css) |
+| 🎄 Christmas Cozy | Kamin, Hund und Katze | [CSS](speedy_christmas_cozy.css) |
+| 🎄 Christmas Magic | Weihnachtsmann, Goldfunken | [CSS](speedy_christmas_magic.css) |
+| 🎆 New Year Elegance | Feuerwerk, Gold | [CSS](speedy_newyear2027_elegance.css) |
+| 🎆 New Year Neon | Neon, Skyline | [CSS](speedy_newyear2027_neon.css) |
+| 🎆 New Year Countdown | Mitternacht, Uhr | [CSS](speedy_newyear2027_countdown.css) |
+| 🎆 New Year Mountain | Berge, Sonnenaufgang | [CSS](speedy_newyear2027_mountain.css) |
+| 🎆 New Year Snowglobe | Schneekugel, Eisblau | [CSS](speedy_newyear2027_snowglobe.css) |
+
+#### 🎄 Christmas Collection – NEW
+
+| Design | Farbwelt & Motiv | CSS-Datei |
+|---|---|---|
+| 🎄 Christmas Classic | Winterdorf, Mond, Gold | [CSS](speedy_christmas_classic.css) |
+| ⛄ Christmas Snowman | Eisblau, Schneemann, Laterne | [CSS](speedy_christmas_snowman.css) |
+| 🎁 Christmas Elegant | Rot, Grün, Gold, Christbaumkugeln | [CSS](speedy_christmas_elegant.css) |
+| 🐾 Christmas Cozy | Kaminfeuer, Hund und Katze | [CSS](speedy_christmas_cozy.css) |
+| 🎅 Christmas Magic | Weihnachtsmann, Goldfunken | [CSS](speedy_christmas_magic.css) |
+
+#### 🎆 Happy New Year 2027 Collection – NEW
+
+| Design | Farbwelt & Motiv | CSS-Datei |
+|---|---|---|
+| 🥂 New Year Elegance | Gold, Feuerwerk, Champagner | [CSS](speedy_newyear2027_elegance.css) |
+| 🌃 New Year Neon | Cyan, Magenta, Skyline | [CSS](speedy_newyear2027_neon.css) |
+| 🕛 New Year Countdown | Gold, Silber, Mitternachtsuhr | [CSS](speedy_newyear2027_countdown.css) |
+| 🏔️ New Year Mountain | Alpen, Sonnenaufgang, Gold | [CSS](speedy_newyear2027_mountain.css) |
+| ❄️ New Year Snowglobe | Eisblau, Schneekugel | [CSS](speedy_newyear2027_snowglobe.css) |
+
 ### 🚀 Highlights
 
-- 25 individuelle WebIF-Designs
+- 35 individuelle WebIF-Designs
 - 15 Original-Designs mit eingebetteten 3D-Bannerbildern
 - 10 Extreme-Designs mit individuellen eingebetteten PNG-Bannerbildern
+- 10 festliche Christmas- und New-Year-2027-Designs mit eingebetteten PNG-Bannern in voller Breite
+- 5 Weihnachts- und 5 Neujahrsdesigns mit eingebetteten PNG-Bannern über die volle Breite
 - Chrom-, Metallic- und Neon-Effekte
 - Moderne 3D-Menüs, Buttons, Tabellen und Tooltips
 - Zentral einstellbare Farbpaletten mit deutschen Kommentaren
@@ -77,7 +130,7 @@ Verwandle dein OSCam-WebIF in eine futuristische Kommandozentrale mit spektakul�
 - Keine zusätzlichen Bilddateien erforderlich
 - Keine Quellcodeänderungen bei externer CSS-Nutzung
 
-### 🛠️ OSCam Patch Manager New 2.5.5
+### 🛠️ OSCam Patch Manager New 2.5.6
 
 **WebIF Style Manager – Jetzt verfügbar!**
 
@@ -97,7 +150,7 @@ Verwalte deine Lieblingsdesigns komfortabel direkt im OSCam Patch Manager New.
 - Keine separaten CSS-Patches erforderlich
 - Mehrsprachige Benutzeroberfläche
 
-[OSCam Patch Manager New](https://github.com/speedy005/oscam_patch_manager_new) · [Version 2.5.5](https://github.com/speedy005/oscam_patch_manager_new/releases/tag/v2.5.5)
+[OSCam Patch Manager New](https://github.com/speedy005/oscam_patch_manager_new) · [Version 2.5.6](https://github.com/speedy005/oscam_patch_manager_new/releases/tag/v2.5.6)
 
 ### 📥 Manuelle Installation
 
@@ -134,7 +187,7 @@ Mit `none` anstelle von `grid` kann das Banner ausgeblendet werden.
 
 ### ℹ️ Teststatus
 
-Die 15 ursprünglichen Designs wurden bereits in WebIF-Vorschauen geprüft. Die zehn neuen Extreme-Designs wurden auf grundlegende CSS-Syntax und PNG-Bilddaten geprüft. Die praktische Abnahme der neuen Designs im laufenden OSCam-WebIF steht noch aus.
+Die 15 ursprünglichen Designs wurden bereits in WebIF-Vorschauen geprüft. Die zehn neuen Extreme-Designs wurden auf grundlegende CSS-Syntax und PNG-Bilddaten geprüft. Die vollständige native Abnahme der Extreme- und Holiday-Designs steht noch aus.
 
 ---
 
@@ -144,7 +197,7 @@ Die 15 ursprünglichen Designs wurden bereits in WebIF-Vorschauen geprüft. Die 
 
 Transform your OSCam WebIF into a futuristic control center featuring spectacular banners, glowing neon accents, premium metallic surfaces and impressive 3D effects.
 
-### 🎨 25 Unique Themes
+### 🎨 35 Unique Themes
 
 #### ⚡ Original 3D Collection
 
@@ -181,11 +234,48 @@ Transform your OSCam WebIF into a futuristic control center featuring spectacula
 | 🪐 Dark Matter | Black, violet, outer space | [CSS](speedy_dark_matter.css) |
 | 🦂 Scorpion X | Copper, orange, scorpion | [CSS](speedy_scorpion_x.css) |
 
+#### 🎄 Christmas & Happy New Year 2027 – NEW
+
+| Theme | Motif | CSS file |
+|---|---|---|
+| 🎄 Christmas Classic | Winter village, Santa | [CSS](speedy_christmas_classic.css) |
+| 🎄 Christmas Snowman | Snowman, ice blue | [CSS](speedy_christmas_snowman.css) |
+| 🎄 Christmas Elegant | Ornaments, gold | [CSS](speedy_christmas_elegant.css) |
+| 🎄 Christmas Cozy | Fireplace, dog and cat | [CSS](speedy_christmas_cozy.css) |
+| 🎄 Christmas Magic | Santa, golden sparks | [CSS](speedy_christmas_magic.css) |
+| 🎆 New Year Elegance | Fireworks, gold | [CSS](speedy_newyear2027_elegance.css) |
+| 🎆 New Year Neon | Neon, skyline | [CSS](speedy_newyear2027_neon.css) |
+| 🎆 New Year Countdown | Midnight, clock | [CSS](speedy_newyear2027_countdown.css) |
+| 🎆 New Year Mountain | Mountains, sunrise | [CSS](speedy_newyear2027_mountain.css) |
+| 🎆 New Year Snowglobe | Snow globe, ice blue | [CSS](speedy_newyear2027_snowglobe.css) |
+
+#### 🎄 Christmas Collection – NEW
+
+| Theme | Color scheme & motif | CSS file |
+|---|---|---|
+| 🎄 Christmas Classic | Winter village, moon, gold | [CSS](speedy_christmas_classic.css) |
+| ⛄ Christmas Snowman | Ice blue, snowman, lantern | [CSS](speedy_christmas_snowman.css) |
+| 🎁 Christmas Elegant | Red, green, gold, ornaments | [CSS](speedy_christmas_elegant.css) |
+| 🐾 Christmas Cozy | Fireplace, dog and cat | [CSS](speedy_christmas_cozy.css) |
+| 🎅 Christmas Magic | Santa, golden sparks | [CSS](speedy_christmas_magic.css) |
+
+#### 🎆 Happy New Year 2027 Collection – NEW
+
+| Theme | Color scheme & motif | CSS file |
+|---|---|---|
+| 🥂 New Year Elegance | Gold, fireworks, champagne | [CSS](speedy_newyear2027_elegance.css) |
+| 🌃 New Year Neon | Cyan, magenta, skyline | [CSS](speedy_newyear2027_neon.css) |
+| 🕛 New Year Countdown | Gold, silver, midnight clock | [CSS](speedy_newyear2027_countdown.css) |
+| 🏔️ New Year Mountain | Mountains, sunrise, gold | [CSS](speedy_newyear2027_mountain.css) |
+| ❄️ New Year Snowglobe | Ice blue, snow globe | [CSS](speedy_newyear2027_snowglobe.css) |
+
 ### 🚀 Features
 
-- 25 unique WebIF themes
+- 35 unique WebIF themes
 - 15 original themes with embedded 3D banner images
 - 10 Extreme themes with unique embedded PNG banner images
+- 10 festive Christmas and New Year 2027 themes with embedded full-width PNG banners
+- 5 Christmas and 5 New Year themes with embedded full-width PNG banners
 - Stunning chrome, metallic and neon effects
 - Modern 3D menus, buttons, tables and tooltips
 - Centrally customizable color palettes
@@ -197,7 +287,7 @@ Transform your OSCam WebIF into a futuristic control center featuring spectacula
 - No additional image files required
 - No source code modifications required for external CSS usage
 
-### 🛠️ OSCam Patch Manager New 2.5.5
+### 🛠️ OSCam Patch Manager New 2.5.6
 
 **WebIF Style Manager – Now Available!**
 
@@ -217,7 +307,7 @@ Manage your favorite WebIF themes directly within OSCam Patch Manager New.
 - No separate CSS patches required
 - Multilingual user interface
 
-[OSCam Patch Manager New](https://github.com/speedy005/oscam_patch_manager_new) · [Version 2.5.5](https://github.com/speedy005/oscam_patch_manager_new/releases/tag/v2.5.5)
+[OSCam Patch Manager New](https://github.com/speedy005/oscam_patch_manager_new) · [Version 2.5.6](https://github.com/speedy005/oscam_patch_manager_new/releases/tag/v2.5.6)
 
 ### 📥 Manual Installation
 
@@ -254,7 +344,7 @@ Set the banner visibility to `none` instead of `grid` to hide the banner.
 
 ### ℹ️ Testing Status
 
-The original 15 themes have been tested in WebIF previews. The ten new Extreme themes have passed basic CSS syntax and PNG image data checks. Practical testing of the new themes in a running OSCam WebIF is still pending.
+The original 15 themes have been tested in WebIF previews. The ten new Extreme themes have passed basic CSS syntax and PNG image data checks. Complete native testing of the Extreme and Holiday themes is still pending.
 
 ---
 
@@ -263,16 +353,18 @@ The original 15 themes have been tested in WebIF previews. The ten new Extreme t
 - Original stylesheet and authorship: **Kitte888**
 - Speedy WebIF 3D designs and modifications: **speedy005**
 - Speedy WebIF Extreme Collection: **speedy005**
+- Speedy Christmas & Happy New Year 2027 Collection: **speedy005**
+- Christmas & Happy New Year 2027 Collection: **speedy005**
 
 Respect and appreciation for the original work.
 
 ---
 
-**25 DESIGNS. ONE CONTROL CENTER.**
+**35 DESIGNS. ONE CONTROL CENTER.**
 
 **CHOOSE YOUR STYLE. FEEL THE POWER.**
 
-🔥 **ORIGINAL 3D COLLECTION × EXTREME COLLECTION** 🔥
+🔥 **ORIGINAL 3D × EXTREME × HOLIDAY 2027** 🔥
 
 ⚡ **SPEEDY OSCAM WEBIF 3D** ⚡
 
