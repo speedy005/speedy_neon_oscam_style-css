@@ -2,7 +2,7 @@
 
 **25 STYLES · ONE OSCAM · UNLIMITED PERSONALITY**
 
-![Speedy Neon WebIF 3D – design preview](speedy-neon-preview.png)
+![Speedy Neon WebIF 3D – design preview](speedy-css.png)
 
 *Design preview with illustrative status and log data / Designvorschau mit beispielhaften Status- und Logdaten.*
 
