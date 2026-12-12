@@ -14,7 +14,7 @@
 
 **10 NEW DESIGNS · EXTREME COLORS · UNIQUE BANNERS**
 
-![Speedy WebIF Extreme Collection](Speedy-Extreme-Banner-Vorschau.png)
+![Speedy WebIF Extreme Collection](oscam-css.png)
 
 ---
 
@@ -65,7 +65,7 @@ Verwandle dein OSCam-WebIF in eine futuristische Kommandozentrale mit spektakul�
 
 - 25 individuelle WebIF-Designs
 - 15 Original-Designs mit eingebetteten 3D-Bannerbildern
-- 10 Extreme-Designs mit individuellen eingebetteten SVG-Bannern
+- 10 Extreme-Designs mit individuellen eingebetteten PNG-Bannerbildern
 - Chrom-, Metallic- und Neon-Effekte
 - Moderne 3D-Menüs, Buttons, Tabellen und Tooltips
 - Zentral einstellbare Farbpaletten mit deutschen Kommentaren
@@ -77,7 +77,7 @@ Verwandle dein OSCam-WebIF in eine futuristische Kommandozentrale mit spektakul�
 - Keine zusätzlichen Bilddateien erforderlich
 - Keine Quellcodeänderungen bei externer CSS-Nutzung
 
-### 🛠️ OSCam Patch Manager New 2.5.4
+### 🛠️ OSCam Patch Manager New 2.5.5
 
 **WebIF Style Manager – Jetzt verfügbar!**
 
@@ -97,7 +97,7 @@ Verwalte deine Lieblingsdesigns komfortabel direkt im OSCam Patch Manager New.
 - Keine separaten CSS-Patches erforderlich
 - Mehrsprachige Benutzeroberfläche
 
-[OSCam Patch Manager New](https://github.com/speedy005/oscam_patch_manager_new) · [Version 2.5.4](https://github.com/speedy005/oscam_patch_manager_new/releases/tag/v2.5.4)
+[OSCam Patch Manager New](https://github.com/speedy005/oscam_patch_manager_new) · [Version 2.5.5](https://github.com/speedy005/oscam_patch_manager_new/releases/tag/v2.5.5)
 
 ### 📥 Manuelle Installation
 
@@ -134,7 +134,7 @@ Mit `none` anstelle von `grid` kann das Banner ausgeblendet werden.
 
 ### ℹ️ Teststatus
 
-Die 15 ursprünglichen Designs wurden bereits in WebIF-Vorschauen geprüft. Die zehn neuen Extreme-Designs wurden auf grundlegende CSS-Syntax und SVG-Darstellung geprüft. Die praktische Abnahme der neuen Designs im laufenden OSCam-WebIF steht noch aus.
+Die 15 ursprünglichen Designs wurden bereits in WebIF-Vorschauen geprüft. Die zehn neuen Extreme-Designs wurden auf grundlegende CSS-Syntax und PNG-Bilddaten geprüft. Die praktische Abnahme der neuen Designs im laufenden OSCam-WebIF steht noch aus.
 
 ---
 
@@ -185,7 +185,7 @@ Transform your OSCam WebIF into a futuristic control center featuring spectacula
 
 - 25 unique WebIF themes
 - 15 original themes with embedded 3D banner images
-- 10 Extreme themes with unique embedded SVG banners
+- 10 Extreme themes with unique embedded PNG banner images
 - Stunning chrome, metallic and neon effects
 - Modern 3D menus, buttons, tables and tooltips
 - Centrally customizable color palettes
@@ -197,7 +197,7 @@ Transform your OSCam WebIF into a futuristic control center featuring spectacula
 - No additional image files required
 - No source code modifications required for external CSS usage
 
-### 🛠️ OSCam Patch Manager New 2.5.4
+### 🛠️ OSCam Patch Manager New 2.5.5
 
 **WebIF Style Manager – Now Available!**
 
@@ -217,7 +217,7 @@ Manage your favorite WebIF themes directly within OSCam Patch Manager New.
 - No separate CSS patches required
 - Multilingual user interface
 
-[OSCam Patch Manager New](https://github.com/speedy005/oscam_patch_manager_new) · [Version 2.5.4](https://github.com/speedy005/oscam_patch_manager_new/releases/tag/v2.5.4)
+[OSCam Patch Manager New](https://github.com/speedy005/oscam_patch_manager_new) · [Version 2.5.5](https://github.com/speedy005/oscam_patch_manager_new/releases/tag/v2.5.5)
 
 ### 📥 Manual Installation
 
@@ -254,7 +254,7 @@ Set the banner visibility to `none` instead of `grid` to hide the banner.
 
 ### ℹ️ Testing Status
 
-The original 15 themes have been tested in WebIF previews. The ten new Extreme themes have passed basic CSS syntax and SVG rendering checks. Practical testing of the new themes in a running OSCam WebIF is still pending.
+The original 15 themes have been tested in WebIF previews. The ten new Extreme themes have passed basic CSS syntax and PNG image data checks. Practical testing of the new themes in a running OSCam WebIF is still pending.
 
 ---
 
